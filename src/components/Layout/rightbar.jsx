@@ -45,7 +45,7 @@ const segmentBtn = (active, isDark) =>
 const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky }) => {
   const { theme, direction, toggleTheme, toggleDirection, changePrimaryColor, primaryColor } = useTheme();
   const isDark = theme === 'dark';
-  const drawerX = settingsOpen ? '0%' : direction === 'ltr' ? '100%' : '-100%';
+  const offscreenX = direction === 'ltr' ? '100%' : '-100%';
 
   const activePreset = PRIMARY_COLORS.find((c) => c.hex.toLowerCase() === primaryColor.toLowerCase());
 
@@ -73,6 +73,7 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
       <AnimatePresence>
         {settingsOpen && (
           <motion.div
+            key="rightbar-backdrop"
             onClick={() => setSettingsOpen(false)}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -81,13 +82,16 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             className="fixed inset-0 bg-zinc-950/50 backdrop-blur-sm z-90"
           />
         )}
-      </AnimatePresence>
 
-      <motion.aside
-        animate={{ x: drawerX }}
-        transition={DRAWER_TRANSITION}
-        aria-label="Theme settings"
-        data-lenis-prevent
+        {settingsOpen && (
+          <motion.aside
+            key="rightbar-drawer"
+            initial={{ x: offscreenX }}
+            animate={{ x: '0%' }}
+            exit={{ x: offscreenX }}
+            transition={DRAWER_TRANSITION}
+            aria-label="Theme settings"
+            data-lenis-prevent
         className={cx(
           'fixed top-0 bottom-0 z-100 h-dvh w-80 sm:w-96 flex flex-col overflow-hidden border-s backdrop-blur-2xl',
           direction === 'ltr' ? 'right-0' : 'left-0',
@@ -332,7 +336,9 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             Done
           </button>
         </div>
-      </motion.aside>
+          </motion.aside>
+        )}
+      </AnimatePresence>
     </>
   );
 };

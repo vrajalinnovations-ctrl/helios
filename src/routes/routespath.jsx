@@ -1,6 +1,6 @@
 import { Suspense, lazy } from 'react';
 import { Route, Routes } from 'react-router-dom';
-import { Toaster } from 'react-hot-toast';
+import AppToaster from '../components/ui/toaster';
 import DashboardLayout from '../components/Layout/dashboard';
 import { SplashLoader } from '../components/ui/pageloader';
 
@@ -80,23 +80,9 @@ const DASHBOARD_ROUTES = [
   { path: 'ui-elements/spinner', Component: SpinnerUi },
 ];
 
-const TOAST_OPTIONS = {
-  duration: 3000,
-  className:
-    'bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 border border-zinc-200 dark:border-white/10 text-sm font-medium px-4 py-3 rounded-xl shadow-2xl backdrop-blur-md',
-  success: {
-    className: 'border-emerald-500/40',
-    iconTheme: { primary: '#22c55e', secondary: '#ffffff' },
-  },
-  error: {
-    className: 'border-rose-500/40',
-    iconTheme: { primary: '#ef4444', secondary: '#ffffff' },
-  },
-};
-
 const RoutePath = () => (
   <>
-    <Toaster toastOptions={TOAST_OPTIONS} />
+    <AppToaster />
     <Suspense fallback={<SplashLoader />}>
       <Routes>
         {STANDALONE_ROUTES.map((route) => {

@@ -1150,7 +1150,7 @@ const Overview = () => {
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <h3 className="text-sm font-medium text-zinc-900 dark:text-zinc-100 truncate">
-                  Vraj Makvana
+                  Alex Mercer
                 </h3>
                 <Badges variant="soft" color="primary" size="sm" rounded="md">
                   Admin

@@ -120,7 +120,7 @@
       "event": "API Token Rotated (Analytics Ingest)",
       "status": "Success",
       "ip": "192.168.1.45",
-      "actor": "vraj@workspace.io",
+      "actor": "alex@workspace.io",
       "time": "May 20, 2026, 09:12"
     },
     {
@@ -128,7 +128,7 @@
       "event": "2FA Passkey Verification Passed",
       "status": "Success",
       "ip": "192.168.1.45",
-      "actor": "vraj@workspace.io",
+      "actor": "alex@workspace.io",
       "time": "May 20, 2026, 08:30"
     },
     {
@@ -160,7 +160,7 @@
       "event": "RBAC Role Policy Updated (Billing)",
       "status": "Success",
       "ip": "192.168.1.45",
-      "actor": "vraj@workspace.io",
+      "actor": "alex@workspace.io",
       "time": "May 17, 2026, 10:18"
     }
   ],

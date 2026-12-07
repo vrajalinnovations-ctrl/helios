@@ -42,14 +42,13 @@ const TradingStatus = () => {
   const perPage = 6;
 
   const handleToggleStatus = (id) => {
+    const target = services.find((srv) => srv.id === id);
+    if (!target) return;
+    const nextStatus = target.status === 'Active' ? 'Paused' : 'Active';
     setServices((prev) =>
-      prev.map((srv) => {
-        if (srv.id !== id) return srv;
-        const nextStatus = srv.status === 'Active' ? 'Paused' : 'Active';
-        toast.success(`${srv.service} is now ${nextStatus}`);
-        return { ...srv, status: nextStatus };
-      })
+      prev.map((srv) => (srv.id === id ? { ...srv, status: nextStatus } : srv))
     );
+    toast.success(`${target.service} is now ${nextStatus}`);
   };
 
   const handleDelete = (id) => {

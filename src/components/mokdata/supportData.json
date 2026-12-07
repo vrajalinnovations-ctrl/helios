@@ -2,9 +2,9 @@
   "tickets": [
     {
       "id": 1,
-      "user": "Aisha Sharma",
+      "user": "Hannah Miller",
       "organization": "Northstar Labs",
-      "email": "aisha@northstar.io",
+      "email": "hannah@northstar.io",
       "title": "Invoice #8841 VAT Number Update",
       "category": "Billing",
       "priority": "High",
@@ -15,16 +15,16 @@
         {
           "from": "admin",
           "name": "Maya (Billing Ops)",
-          "message": "Hi Aisha, I've updated your tax profile on Northstar Labs and queued a regenerated PDF invoice.",
+          "message": "Hi Hannah, I've updated your tax profile on Northstar Labs and queued a regenerated PDF invoice.",
           "time": "5 mins ago"
         }
       ]
     },
     {
       "id": 2,
-      "user": "Rahul Verma",
+      "user": "Noah Bennett",
       "organization": "Kinetix Cloud",
-      "email": "rahul@kinetix.dev",
+      "email": "noah@kinetix.dev",
       "title": "Organization Verification Document Resubmission",
       "category": "Verification",
       "priority": "Medium",
@@ -35,9 +35,9 @@
     },
     {
       "id": 3,
-      "user": "Vraj Makvana",
+      "user": "Alex Mercer",
       "organization": "Verve Commerce",
-      "email": "vraj@verve.shop",
+      "email": "alex@verve.shop",
       "title": "Reset Hardware Passkey for Admin Account",
       "category": "Security",
       "priority": "High",
@@ -48,16 +48,16 @@
         {
           "from": "admin",
           "name": "Liam (Security Ops)",
-          "message": "Hi Vraj, recovery enrollment has been verified and enabled on your workspace. Please add your new passkey under Security.",
+          "message": "Hi Alex, recovery enrollment has been verified and enabled on your workspace. Please add your new passkey under Security.",
           "time": "Yesterday"
         }
       ]
     },
     {
       "id": 4,
-      "user": "Priya Patel",
+      "user": "Chloe Parker",
       "organization": "Orbit Logistics",
-      "email": "priya@orbitfreight.com",
+      "email": "chloe@orbitfreight.com",
       "title": "Webhook Retry Queue Delay in EU-West",
       "category": "Technical",
       "priority": "High",
@@ -68,9 +68,9 @@
     },
     {
       "id": 5,
-      "user": "Ankit Desai",
+      "user": "Logan Reed",
       "organization": "Aether AI",
-      "email": "ankit@aether.ai",
+      "email": "logan@aether.ai",
       "title": "Enterprise API Burst Quota Increase",
       "category": "Technical",
       "priority": "Medium",
@@ -80,8 +80,8 @@
       "replies": [
         {
           "from": "admin",
-          "name": "Aarav (Platform Lead)",
-          "message": "Hi Ankit, we've applied a temporary 5,000 req/min burst override while Billing finalizes your tier addendum.",
+          "name": "Ethan (Platform Lead)",
+          "message": "Hi Logan, we've applied a temporary 5,000 req/min burst override while Billing finalizes your tier addendum.",
           "time": "1 hour ago"
         }
       ]

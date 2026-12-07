@@ -89,7 +89,7 @@ const CardUi = () => {
           <Card
             title="Ambient glass"
             subtitle="Unified surface container"
-            action={<span className="text-xs font-mono text-zinc-500 dark:text-zinc-400">v3.2</span>}
+            action={<span className="text-xs font-mono text-zinc-500 dark:text-zinc-400">v1.0</span>}
             footer="Backdrop blur · specular hairline"
           >
             <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed">
@@ -225,11 +225,10 @@ const CardUi = () => {
                       {stat.label}
                     </span>
                     <span
-                      className={`inline-flex items-center gap-0.5 text-xs font-mono font-medium ${
-                        stat.up
+                      className={`inline-flex items-center gap-0.5 text-xs font-mono font-medium ${stat.up
                           ? 'text-emerald-600 dark:text-emerald-400'
                           : 'text-rose-600 dark:text-rose-400'
-                      }`}
+                        }`}
                     >
                       {stat.up ? <ArrowUpRight size={12} /> : <ArrowDownRight size={12} />}
                       {stat.delta}
@@ -316,9 +315,8 @@ const CardUi = () => {
                   >
                     <div className="flex items-center gap-3 min-w-0">
                       <span
-                        className={`h-2 w-2 rounded-full shrink-0 ${
-                          active ? 'bg-primary' : 'bg-zinc-400'
-                        }`}
+                        className={`h-2 w-2 rounded-full shrink-0 ${active ? 'bg-primary' : 'bg-zinc-400'
+                          }`}
                       />
                       <div className="min-w-0">
                         <p className="text-sm font-medium text-zinc-900 dark:text-zinc-100 truncate">
@@ -369,11 +367,10 @@ const CardUi = () => {
                       )}
                     </span>
                     <span
-                      className={`text-sm font-medium truncate ${
-                        item.done
+                      className={`text-sm font-medium truncate ${item.done
                           ? 'line-through text-zinc-400 dark:text-zinc-500'
                           : 'text-zinc-900 dark:text-zinc-100'
-                      }`}
+                        }`}
                     >
                       {item.label}
                     </span>
@@ -444,7 +441,7 @@ const CardUi = () => {
                     Horizontal split card pairing visual media with hairline-divided contributor rows
                   </p>
                   <ul className="mt-4 divide-y divide-zinc-200/80 dark:divide-zinc-800">
-                    {['Ravi Sharma', 'Neha Kapoor', 'Karan Mehta'].map((name) => (
+                    {['Ryan Cooper', 'Claire Bennett', 'Dylan Foster'].map((name) => (
                       <li key={name} className="py-2.5 flex items-center gap-3">
                         <span className="h-7 w-7 rounded-lg border border-zinc-200 bg-zinc-50 text-zinc-700 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300 flex items-center justify-center text-xs font-medium">
                           {name[0]}
@@ -484,7 +481,7 @@ const CardUi = () => {
             </div>
             <div className="p-5 space-y-3">
               <div className="flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400">
-                <span className="font-mono">Changelog v3.2</span>
+                <span className="font-mono">Changelog v1.0</span>
                 <span className="inline-flex items-center gap-1">
                   <Clock size={12} strokeWidth={1.5} /> 4 min read
                 </span>
@@ -637,9 +634,9 @@ const CardUi = () => {
         {/* Team Profiles + Quote Callout */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
-            [user1, 'Aarav Patel', 'Product designer'],
-            [user2, 'Vraj Makvana', 'Platform engineer'],
-            [user3, 'Vikram Rao', 'Operations lead'],
+            [user1, 'Ethan Carter', 'Product designer'],
+            [user2, 'Alex Mercer', 'Platform engineer'],
+            [user3, 'Logan Brooks', 'Operations lead'],
           ].map(([avatar, name, role]) => (
             <Card key={name} padding="p-5" className="text-center">
               <img

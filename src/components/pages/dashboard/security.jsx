@@ -101,14 +101,13 @@ const Security = () => {
   );
 
   const togglePolicy = (id) => {
+    const target = policies.find((policy) => policy.id === id);
+    if (!target) return;
+    const next = !target.enabled;
     setPolicies((prev) =>
-      prev.map((policy) => {
-        if (policy.id !== id) return policy;
-        const next = !policy.enabled;
-        toast.success(`${policy.title} ${next ? 'enabled' : 'disabled'}`);
-        return { ...policy, enabled: next };
-      })
+      prev.map((policy) => (policy.id === id ? { ...policy, enabled: next } : policy))
     );
+    toast.success(`${target.title} ${next ? 'enabled' : 'disabled'}`);
   };
 
   const handleRevokeSession = (id, device) => {

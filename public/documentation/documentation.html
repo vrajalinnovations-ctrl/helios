@@ -8,10 +8,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="./images/logo-sm.png" />
   <title>Documentation — Helios React.js 19 Workspace Dashboard</title>
-  <meta name="description" content="Official Helios documentation covering installation, deployment, theme customization, layout architecture, routing, UI library primitives, charts, and support." />
+  <meta name="description"
+    content="Official Helios documentation covering installation, deployment, theme customization, layout architecture, routing, UI library primitives, charts, and support." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="./css/app.css" />
 </head>
 
@@ -31,10 +34,12 @@
       </nav>
 
       <div class="header-actions">
-        <span class="version-chip">v1.0.0</span>
+        <span class="version-chip">v1.00</span>
         <a href="/" target="_blank" rel="noopener" class="btn btn-header">Open Live App</a>
-        <button type="button" class="mobile-menu-btn" id="mobileNavBtn" aria-label="Toggle navigation" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+        <button type="button" class="mobile-menu-btn" id="mobileNavBtn" aria-label="Toggle navigation"
+          aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+            stroke-linecap="round">
             <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
         </button>
@@ -52,11 +57,13 @@
   <!-- Compact Docs Hero Banner -->
   <section id="top" class="hero-section hero-section--compact">
     <svg class="hero-wave" viewBox="0 0 1440 320" fill="none" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M-120 250C200 150 480 280 820 190C1100 115 1300 70 1560 130" stroke="rgba(255,255,255,0.68)" stroke-width="52" />
+      <path d="M-120 250C200 150 480 280 820 190C1100 115 1300 70 1560 130" stroke="rgba(255,255,255,0.68)"
+        stroke-width="52" />
     </svg>
     <div class="hero-content">
       <div class="hero-pill">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
         </svg>
         <span>Introduction &amp; Developer Handbook</span>
@@ -68,7 +75,8 @@
       </h1>
 
       <p class="hero-description">
-        Step-by-step guidance for installing, configuring, theming, and extending Helios across your fintech, SaaS billing, and workspace operations portal.
+        Step-by-step guidance for installing, configuring, theming, and extending Helios across your fintech, SaaS
+        billing, and workspace operations portal.
       </p>
 
       <div class="hero-cta-row">
@@ -85,14 +93,16 @@
         <!-- Categorized Left Sidebar TOC -->
         <aside class="docs-rail" aria-label="Documentation table of contents">
           <div class="docs-rail-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c026d3" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
             </svg>
             <span>Documentation</span>
           </div>
 
           <div class="docs-search-wrap">
-            <input type="search" id="docSearch" class="docs-search" placeholder="Filter topics..." aria-label="Filter documentation topics" />
+            <input type="search" id="docSearch" class="docs-search" placeholder="Filter topics..."
+              aria-label="Filter documentation topics" />
           </div>
 
           <!-- Group 1: Introduction & Setup -->
@@ -147,7 +157,8 @@
           <div class="doc-intro-banner">
             <h2>Welcome to Helios — Fintech &amp; Workspace React Admin Documentation</h2>
             <p>
-              This guide walks through local setup, production deployment, runtime theming, layout composition, route splitting, and reusable UI primitives engineered for modern SaaS and financial platforms.
+              This guide walks through local setup, production deployment, runtime theming, layout composition, route
+              splitting, and reusable UI primitives engineered for modern SaaS and financial platforms.
             </p>
           </div>
 
@@ -160,19 +171,33 @@
               <h2 class="doc-card-title">1. Product Overview: Helios Workspace Admin</h2>
             </div>
             <p class="doc-lead">
-              <strong>Helios</strong> is a dark-first fintech &amp; SaaS workspace admin dashboard built with <strong>React 19</strong>, <strong>Tailwind CSS v4</strong>, and <strong>Vite 8</strong>. Designed around unified frosted ambient glass surfaces and modular component primitives, Helios accelerates delivery for revenue dashboards, billing consoles, compliance workflows, and internal admin tools.
+              <strong>Helios</strong> is a dark-first fintech &amp; SaaS workspace admin dashboard built with
+              <strong>React 19</strong>, <strong>Tailwind CSS v4</strong>, and <strong>Vite 8</strong>. Designed around
+              unified frosted ambient glass surfaces and modular component primitives, Helios accelerates delivery for
+              revenue dashboards, billing consoles, compliance workflows, and internal admin tools.
             </p>
 
             <h3 class="doc-subhead">Key Highlights</h3>
             <ul class="changelog-list">
-              <li><strong>Modern Core Stack:</strong> Built on React 19, Tailwind CSS v4 (<code class="inline-code">@tailwindcss/vite</code>), and Vite 8 with Rolldown vendor chunking.</li>
-              <li><strong>32+ Pre-built Routes:</strong> Workspace overview, analytics, billing &amp; treasury, invoices, KYC verification, security audit, service status, support tickets, approval queues, authentication flows, 404/500 error screens, and 15 UI element studios.</li>
-              <li><strong>Dual Theme Mode:</strong> Dark default and crisp Light mode powered by <code class="inline-code">ThemeProvider</code> with View Transitions API animations.</li>
-              <li><strong>Bi-directional (LTR &amp; RTL):</strong> Instant left-to-right and right-to-left switching with Tailwind CSS logical properties.</li>
-              <li><strong>12-Color Accent Engine + Hex Picker:</strong> Real-time shade generation (<code class="inline-code">--primary-50</code> to <code class="inline-code">--primary-950</code>) inside the slide-over customizer.</li>
-              <li><strong>Lenis Smooth Scrolling &amp; Boot Splash:</strong> Root smooth scrolling with per-route reset plus an editorial first-boot <code class="inline-code">SplashLoader</code>.</li>
-              <li><strong>Interactive Data Visualizations:</strong> Responsive area, bar, composed, and donut charts powered by Recharts 3 with tabular-num tooltips.</li>
-              <li><strong>Code-Splitting &amp; Clean Tooling:</strong> Route-level <code class="inline-code">React.lazy()</code> + <code class="inline-code">&lt;Suspense&gt;</code> and zero ESLint errors.</li>
+              <li><strong>Modern Core Stack:</strong> Built on React 19, Tailwind CSS v4 (<code
+                  class="inline-code">@tailwindcss/vite</code>), and Vite 8 with Rolldown vendor chunking.</li>
+              <li><strong>32+ Pre-built Routes:</strong> Workspace overview, analytics, billing &amp; treasury,
+                invoices, KYC verification, security audit, service status, support tickets, approval queues,
+                authentication flows, 404/500 error screens, and 15 UI element studios.</li>
+              <li><strong>Dual Theme Mode:</strong> Dark default and crisp Light mode powered by <code
+                  class="inline-code">ThemeProvider</code> with View Transitions API animations.</li>
+              <li><strong>Bi-directional (LTR &amp; RTL):</strong> Instant left-to-right and right-to-left switching
+                with Tailwind CSS logical properties.</li>
+              <li><strong>12-Color Accent Engine + Hex Picker:</strong> Real-time shade generation (<code
+                  class="inline-code">--primary-50</code> to <code class="inline-code">--primary-950</code>) inside the
+                slide-over customizer.</li>
+              <li><strong>Lenis Smooth Scrolling &amp; Boot Splash:</strong> Root smooth scrolling with per-route reset
+                plus an editorial first-boot <code class="inline-code">SplashLoader</code>.</li>
+              <li><strong>Interactive Data Visualizations:</strong> Responsive area, bar, composed, and donut charts
+                powered by Recharts 3 with tabular-num tooltips.</li>
+              <li><strong>Code-Splitting &amp; Clean Tooling:</strong> Route-level <code
+                  class="inline-code">React.lazy()</code> + <code class="inline-code">&lt;Suspense&gt;</code> and zero
+                ESLint errors.</li>
             </ul>
 
             <h3 class="doc-subhead">Technology Stack</h3>
@@ -186,18 +211,66 @@
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td><strong>React</strong> &amp; <strong>React DOM</strong></td><td><span class="ver-pill">^19.2.6</span></td><td>Modern component runtime and concurrent DOM rendering</td></tr>
-                  <tr><td><strong>Tailwind CSS</strong></td><td><span class="ver-pill">^4.3.3</span></td><td>Utility-first CSS engine using <code class="inline-code">@theme inline</code> tokens</td></tr>
-                  <tr><td><strong>@tailwindcss/vite</strong></td><td><span class="ver-pill">^4.3.0</span></td><td>Official Tailwind CSS v4 Vite integration plugin</td></tr>
-                  <tr><td><strong>Vite</strong></td><td><span class="ver-pill">^8.2.2</span></td><td>Fast HMR dev server and Rolldown production bundler</td></tr>
-                  <tr><td><strong>React Router DOM</strong></td><td><span class="ver-pill">^7.15.1</span></td><td>Declarative client routing with nested dashboard shell</td></tr>
-                  <tr><td><strong>Recharts</strong></td><td><span class="ver-pill">^3.8.1</span></td><td>Composable React SVG charting library for revenue &amp; cohort visuals</td></tr>
-                  <tr><td><strong>Framer Motion</strong></td><td><span class="ver-pill">^12.43.0</span></td><td>Smooth sidebar push, drawer reveals, and splash animations</td></tr>
-                  <tr><td><strong>Lenis</strong></td><td><span class="ver-pill">^1.3.26</span></td><td>Smooth wheel scrolling with route-reset hooks</td></tr>
-                  <tr><td><strong>Lucide React</strong></td><td><span class="ver-pill">^1.16.0</span></td><td>Consistent outline SVG icons at <code class="inline-code">strokeWidth={1.5}</code></td></tr>
-                  <tr><td><strong>@headlessui/react</strong></td><td><span class="ver-pill">^2.2.10</span></td><td>Accessible Dialog, Menu, and disclosure primitives</td></tr>
-                  <tr><td><strong>React Hot Toast</strong></td><td><span class="ver-pill">^2.6.0</span></td><td>Non-blocking action toast manager</td></tr>
-                  <tr><td><strong>clsx &amp; tailwind-merge</strong></td><td><span class="ver-pill">^2.1.1 / ^3.6.0</span></td><td>Conditional class composition and utility conflict resolution</td></tr>
+                  <tr>
+                    <td><strong>React</strong> &amp; <strong>React DOM</strong></td>
+                    <td><span class="ver-pill">^19.2.6</span></td>
+                    <td>Modern component runtime and concurrent DOM rendering</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tailwind CSS</strong></td>
+                    <td><span class="ver-pill">^4.3.3</span></td>
+                    <td>Utility-first CSS engine using <code class="inline-code">@theme inline</code> tokens</td>
+                  </tr>
+                  <tr>
+                    <td><strong>@tailwindcss/vite</strong></td>
+                    <td><span class="ver-pill">^4.3.0</span></td>
+                    <td>Official Tailwind CSS v4 Vite integration plugin</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Vite</strong></td>
+                    <td><span class="ver-pill">^8.2.2</span></td>
+                    <td>Fast HMR dev server and Rolldown production bundler</td>
+                  </tr>
+                  <tr>
+                    <td><strong>React Router DOM</strong></td>
+                    <td><span class="ver-pill">^7.15.1</span></td>
+                    <td>Declarative client routing with nested dashboard shell</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Recharts</strong></td>
+                    <td><span class="ver-pill">^3.8.1</span></td>
+                    <td>Composable React SVG charting library for revenue &amp; cohort visuals</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Framer Motion</strong></td>
+                    <td><span class="ver-pill">^12.43.0</span></td>
+                    <td>Smooth sidebar push, drawer reveals, and splash animations</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lenis</strong></td>
+                    <td><span class="ver-pill">^1.3.26</span></td>
+                    <td>Smooth wheel scrolling with route-reset hooks</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lucide React</strong></td>
+                    <td><span class="ver-pill">^1.16.0</span></td>
+                    <td>Consistent outline SVG icons at <code class="inline-code">strokeWidth={1.5}</code></td>
+                  </tr>
+                  <tr>
+                    <td><strong>@headlessui/react</strong></td>
+                    <td><span class="ver-pill">^2.2.10</span></td>
+                    <td>Accessible Dialog, Menu, and disclosure primitives</td>
+                  </tr>
+                  <tr>
+                    <td><strong>React Hot Toast</strong></td>
+                    <td><span class="ver-pill">^2.6.0</span></td>
+                    <td>Non-blocking action toast manager</td>
+                  </tr>
+                  <tr>
+                    <td><strong>clsx &amp; tailwind-merge</strong></td>
+                    <td><span class="ver-pill">^2.1.1 / ^3.6.0</span></td>
+                    <td>Conditional class composition and utility conflict resolution</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -209,19 +282,25 @@
               <span class="doc-step">02</span>
               <h2 class="doc-card-title">2. License &amp; Usage Terms</h2>
             </div>
-            <p class="doc-lead">Review the licensing terms governing commercial and internal deployments of the Helios codebase:</p>
+            <p class="doc-lead">Review the licensing terms governing commercial and internal deployments of the Helios
+              codebase:</p>
             <div class="grid-2">
               <div class="doc-license-card">
                 <h3>Regular License</h3>
-                <p>Use for a single end product where end-users are not charged for access. Ideal for internal SaaS ops portals, client admin panels, and company analytics tools.</p>
+                <p>Use for a single end product where end-users are not charged for access. Ideal for internal SaaS ops
+                  portals, client admin panels, and company analytics tools.</p>
               </div>
               <div class="doc-license-card">
                 <h3>Extended License</h3>
-                <p>Use for a single commercial end product where paying subscribers or customers are billed for access (e.g., paid fintech portals or subscription analytics SaaS).</p>
+                <p>Use for a single commercial end product where paying subscribers or customers are billed for access
+                  (e.g., paid fintech portals or subscription analytics SaaS).</p>
               </div>
             </div>
             <div class="doc-callout">
-              <strong>Important Notice:</strong> Each license covers one end product. You may not redistribute, resell, sub-license, or publish the uncompiled source files as a competing template or UI library. Review standard terms via <a href="https://themeforest.net/licenses/standard" target="_blank" rel="noopener" class="doc-link">Envato License Terms</a>.
+              <strong>Important Notice:</strong> Each license covers one end product. You may not redistribute, resell,
+              sub-license, or publish the uncompiled source files as a competing template or UI library. Review standard
+              terms via <a href="https://themeforest.net/licenses/standard" target="_blank" rel="noopener"
+                class="doc-link">Envato License Terms</a>.
             </div>
           </article>
 
@@ -232,16 +311,26 @@
               <h2 class="doc-card-title">3. Changelog</h2>
             </div>
             <p class="doc-lead">Track version milestones, architectural upgrades, and UI refinements in Helios.</p>
-            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid #f1f5f9;">
-              <strong style="font-size: 15.5px; color: var(--text-dark);">v1.0.0 — Helios Design System &amp; Performance Release</strong>
+            <div
+              style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid #f1f5f9;">
+              <strong style="font-size: 15.5px; color: var(--text-dark);">v1.00 — Helios Design System &amp; Performance
+                Release</strong>
               <span class="ver-pill">Current Release</span>
             </div>
             <ul class="changelog-list">
-              <li><strong>Helios Rebrand &amp; Vector Mark:</strong> Added scalable <code class="inline-code">BrandLogo</code> emblem, updated title/favicon, and refreshed documentation pages.</li>
-              <li><strong>Unified Ambient Card System:</strong> Consolidated card surfaces into one primary-reactive frosted-glass implementation (<code class="inline-code">src/components/ui/card.jsx</code>).</li>
-              <li><strong>32+ Lazy-Loaded Routes:</strong> Workspace operations, billing &amp; invoices, KYC verification, security controls, <code class="inline-code">AuthShell</code> views, 404/500 pages, and 15 UI component studios.</li>
-              <li><strong>Bundle Chunk Optimization:</strong> Configured <code class="inline-code">React.lazy()</code> and Vite <code class="inline-code">manualChunks</code> (~67 kB initial app entry chunk).</li>
-              <li><strong>Shared UI Extraction:</strong> Introduced <code class="inline-code">PageHeader</code>, <code class="inline-code">SearchInput</code>, first-boot <code class="inline-code">SplashLoader</code>, and fixed <code class="inline-code">data-lenis-prevent</code> drawer scrolling.</li>
+              <li><strong>Helios Rebrand &amp; Vector Mark:</strong> Added scalable <code
+                  class="inline-code">BrandLogo</code> emblem, updated title/favicon, and refreshed documentation pages.
+              </li>
+              <li><strong>Unified Ambient Card System:</strong> Consolidated card surfaces into one primary-reactive
+                frosted-glass implementation (<code class="inline-code">src/components/ui/card.jsx</code>).</li>
+              <li><strong>32+ Lazy-Loaded Routes:</strong> Workspace operations, billing &amp; invoices, KYC
+                verification, security controls, <code class="inline-code">AuthShell</code> views, 404/500 pages, and 15
+                UI component studios.</li>
+              <li><strong>Bundle Chunk Optimization:</strong> Configured <code class="inline-code">React.lazy()</code>
+                and Vite <code class="inline-code">manualChunks</code> (~67 kB initial app entry chunk).</li>
+              <li><strong>Shared UI Extraction:</strong> Introduced <code class="inline-code">PageHeader</code>, <code
+                  class="inline-code">SearchInput</code>, first-boot <code class="inline-code">SplashLoader</code>, and
+                fixed <code class="inline-code">data-lenis-prevent</code> drawer scrolling.</li>
             </ul>
           </article>
 
@@ -251,9 +340,11 @@
               <span class="doc-step">04</span>
               <h2 class="doc-card-title">4. File Structure</h2>
             </div>
-            <p class="doc-lead">Helios follows a modular React 19 + Vite workspace structure separating layout shell, atomic UI primitives, page views, datasets, and routing:</p>
+            <p class="doc-lead">Helios follows a modular React 19 + Vite workspace structure separating layout shell,
+              atomic UI primitives, page views, datasets, and routing:</p>
             <div class="code-box">
-              <div class="code-box-bar"><span>helios/</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>helios/</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>helios/
 ├── public/                              # Static assets served directly from /
 │   ├── documentation/                   # Offline showcase &amp; developer docs
@@ -262,8 +353,7 @@
 │   │   ├── js/                          # Interactive docs script (main.js)
 │   │   ├── documentation.html           # Full developer handbook
 │   │   └── index.html                   # Showcase landing page
-│   ├── favicon.svg                      # Vector favicon
-│   └── icons.svg                        # SVG sprite sheet
+│   └── logo-sm.png                      # Favicon &amp; compact mark
 ├── src/
 │   ├── assets/                          # Imported local images (avatars, banners)
 │   ├── components/
@@ -277,7 +367,7 @@
 │   │   │   ├── rightbar.jsx             # Slide-out theme customizer drawer
 │   │   │   ├── footer.jsx               # Workspace footer bar
 │   │   │   └── stylehelpers.jsx         # Class merging &amp; shared shell helpers
-│   │   ├── mokdata/                     # 12 structured JSON datasets (*Data.json)
+│   │   ├── mokdata/                     # 10 structured JSON datasets (*Data.json)
 │   │   ├── pages/
 │   │   │   ├── auth/                    # AuthShell + login, register, password &amp; verify
 │   │   │   ├── dashboard/               # 10 workspace pages (overview, analytics, billing, ...)
@@ -305,32 +395,38 @@
             </div>
             <h3 class="doc-subhead" style="margin-top: 0;">System Prerequisites</h3>
             <ul class="changelog-list">
-              <li><strong>Node.js:</strong> v18.0.0 or higher (v20+ LTS recommended). Check with <code class="inline-code">node -v</code>.</li>
+              <li><strong>Node.js:</strong> v18.0.0 or higher (v20+ LTS recommended). Check with <code
+                  class="inline-code">node -v</code>.</li>
               <li><strong>Package Manager:</strong> npm v9+, pnpm, or yarn.</li>
-              <li><strong>Browser:</strong> Modern Chromium, Firefox, or Safari with View Transitions &amp; Tailwind v4 support.</li>
+              <li><strong>Browser:</strong> Modern Chromium, Firefox, or Safari with View Transitions &amp; Tailwind v4
+                support.</li>
             </ul>
 
             <span class="doc-step-label">Step 1: Open Terminal in the Project Root</span>
             <div class="code-box">
-              <div class="code-box-bar"><span>Navigate to project folder</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Navigate to project folder</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>cd helios</code></pre>
             </div>
 
             <span class="doc-step-label">Step 2: Install Node Dependencies</span>
             <div class="code-box">
-              <div class="code-box-bar"><span>Install packages</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Install packages</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>npm install</code></pre>
             </div>
 
             <span class="doc-step-label">Step 3: Start Local Development Server</span>
             <div class="code-box">
-              <div class="code-box-bar"><span>Run Vite dev server (http://localhost:5173)</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Run Vite dev server (http://localhost:5173)</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>npm run dev</code></pre>
             </div>
 
             <span class="doc-step-label">Step 4: Run Code Linting (Optional Check)</span>
             <div class="code-box">
-              <div class="code-box-bar"><span>Run ESLint across src/</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Run ESLint across src/</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>npm run lint</code></pre>
             </div>
           </article>
@@ -341,23 +437,31 @@
               <span class="doc-step">06</span>
               <h2 class="doc-card-title">6. Deployment &amp; Production Build</h2>
             </div>
-            <p class="doc-lead">Compile optimized JSX chunks, CSS bundles, and static assets into <code class="inline-code">dist/</code>:</p>
+            <p class="doc-lead">Compile optimized JSX chunks, CSS bundles, and static assets into <code
+                class="inline-code">dist/</code>:</p>
             <div class="grid-2">
               <div class="code-box">
-                <div class="code-box-bar"><span>Build production bundle</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+                <div class="code-box-bar"><span>Build production bundle</span><button type="button" class="copy-btn"
+                    data-copy>Copy</button></div>
                 <pre class="code-pre"><code>npm run build</code></pre>
               </div>
               <div class="code-box">
-                <div class="code-box-bar"><span>Preview dist/ locally</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+                <div class="code-box-bar"><span>Preview dist/ locally</span><button type="button" class="copy-btn"
+                    data-copy>Copy</button></div>
                 <pre class="code-pre"><code>npm run preview</code></pre>
               </div>
             </div>
 
             <h3 class="doc-subhead">Hosting Targets &amp; SPA Fallback</h3>
             <ul class="changelog-list">
-              <li><strong>Vercel:</strong> Framework preset <code class="inline-code">Vite</code>, Build Command <code class="inline-code">npm run build</code>, Output Directory <code class="inline-code">dist</code>. Add SPA rewrites so React Router paths resolve to <code class="inline-code">/index.html</code>.</li>
-              <li><strong>Netlify:</strong> Add a <code class="inline-code">_redirects</code> file in <code class="inline-code">public/</code> with <code class="inline-code">/* /index.html 200</code> (excluding <code class="inline-code">/documentation/*</code>).</li>
-              <li><strong>Nginx / Apache:</strong> Point document root to <code class="inline-code">dist/</code> and enable fallback routing (<code class="inline-code">try_files $uri $uri/ /index.html;</code>).</li>
+              <li><strong>Vercel:</strong> Framework preset <code class="inline-code">Vite</code>, Build Command <code
+                  class="inline-code">npm run build</code>, Output Directory <code class="inline-code">dist</code>. Add
+                SPA rewrites so React Router paths resolve to <code class="inline-code">/index.html</code>.</li>
+              <li><strong>Netlify:</strong> Add a <code class="inline-code">_redirects</code> file in <code
+                  class="inline-code">public/</code> with <code class="inline-code">/* /index.html 200</code> (excluding
+                <code class="inline-code">/documentation/*</code>).</li>
+              <li><strong>Nginx / Apache:</strong> Point document root to <code class="inline-code">dist/</code> and
+                enable fallback routing (<code class="inline-code">try_files $uri $uri/ /index.html;</code>).</li>
             </ul>
           </article>
 
@@ -368,15 +472,21 @@
               <h2 class="doc-card-title">7. Theme &amp; Dark Mode Management</h2>
             </div>
             <p class="doc-lead">
-              Theme state is managed globally inside <code class="inline-code">src/components/context/themecontext.jsx</code>. Helios defaults to <code class="inline-code">"dark"</code> and animates theme transitions via the browser View Transitions API when available.
+              Theme state is managed globally inside <code
+                class="inline-code">src/components/context/themecontext.jsx</code>. Helios defaults to <code
+                class="inline-code">"dark"</code> and animates theme transitions via the browser View Transitions API
+              when available.
             </p>
             <div class="code-box" style="margin-bottom: 16px;">
-              <div class="code-box-bar"><span>Change default mode in src/components/context/themecontext.jsx</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Change default mode in
+                  src/components/context/themecontext.jsx</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>// Line 49: Change "dark" to "light" if light mode should be default
 const [theme, setTheme] = useState("dark")</code></pre>
             </div>
             <div class="code-box">
-              <div class="code-box-bar"><span>Use theme state anywhere via useTheme()</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Use theme state anywhere via useTheme()</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>import { useTheme } from '../components/context/themecontext';
 
 const ThemeSwitch = () => {
@@ -397,15 +507,21 @@ const ThemeSwitch = () => {
               <h2 class="doc-card-title">8. Color Customization &amp; Accent Switcher</h2>
             </div>
             <p class="doc-lead">
-              Whenever the primary color changes, <code class="inline-code">applyPrimaryColor()</code> writes <code class="inline-code">--primary-color</code>, <code class="inline-code">--primary-rgb</code>, and every shade stop from <code class="inline-code">--primary-50</code> to <code class="inline-code">--primary-950</code> onto <code class="inline-code">:root</code>. Cards, charts, buttons, and sidebar highlights adapt live.
+              Whenever the primary color changes, <code class="inline-code">applyPrimaryColor()</code> writes <code
+                class="inline-code">--primary-color</code>, <code class="inline-code">--primary-rgb</code>, and every
+              shade stop from <code class="inline-code">--primary-50</code> to <code
+                class="inline-code">--primary-950</code> onto <code class="inline-code">:root</code>. Cards, charts,
+              buttons, and sidebar highlights adapt live.
             </p>
             <div class="code-box" style="margin-bottom: 18px;">
-              <div class="code-box-bar"><span>src/components/context/themecontext.jsx (line 8)</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>src/components/context/themecontext.jsx (line 8)</span><button
+                  type="button" class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>// Update default accent hex across all Helios surfaces
 const DEFAULT_PRIMARY = "#22c55e" // e.g. "#d946ef" (Fuchsia) or "#a855f7" (Purple)</code></pre>
             </div>
 
-            <h3 class="doc-subhead">Curated 12-Color Palette in Theme Customizer (<code class="inline-code">rightbar.jsx</code>)</h3>
+            <h3 class="doc-subhead">Curated 12-Color Palette in Theme Customizer (<code
+                class="inline-code">rightbar.jsx</code>)</h3>
             <div class="table-wrap">
               <table class="doc-table">
                 <thead>
@@ -416,18 +532,66 @@ const DEFAULT_PRIMARY = "#22c55e" // e.g. "#d946ef" (Fuchsia) or "#a855f7" (Purp
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#a855f7;"></span>Purple</span></td><td><code class="inline-code">#a855f7</code></td><td>Modern SaaS admin &amp; high-contrast analytics</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#d946ef;"></span>Fuchsia</span></td><td><code class="inline-code">#d946ef</code></td><td>Expressive product consoles &amp; design systems</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#8b5cf6;"></span>Violet</span></td><td><code class="inline-code">#8b5cf6</code></td><td>Developer tools &amp; cloud telemetry platforms</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#6366f1;"></span>Indigo</span></td><td><code class="inline-code">#6366f1</code></td><td>Enterprise billing &amp; cohort intelligence</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#22c55e;"></span>Emerald</span></td><td><span class="ver-pill">#22c55e</span></td><td>Default fintech ledger &amp; revenue growth</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#14b8a6;"></span>Teal</span></td><td><code class="inline-code">#14b8a6</code></td><td>Settlement monitoring &amp; health SLAs</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#3b82f6;"></span>Blue</span></td><td><code class="inline-code">#3b82f6</code></td><td>Treasury operations &amp; institutional portals</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#06b6d4;"></span>Cyan</span></td><td><code class="inline-code">#06b6d4</code></td><td>Real-time metrics &amp; infrastructure dashboards</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#f59e0b;"></span>Amber</span></td><td><code class="inline-code">#f59e0b</code></td><td>Alert queues, approvals &amp; audit workspaces</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#ef4444;"></span>Red</span></td><td><code class="inline-code">#ef4444</code></td><td>Security ops &amp; risk surveillance views</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#f43f5e;"></span>Rose</span></td><td><code class="inline-code">#f43f5e</code></td><td>High-priority triage &amp; billing exception portals</td></tr>
-                  <tr><td><span class="doc-swatch-inline"><span style="background:#ec4899;"></span>Pink</span></td><td><code class="inline-code">#ec4899</code></td><td>Brand-forward customer engagement consoles</td></tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#a855f7;"></span>Purple</span></td>
+                    <td><code class="inline-code">#a855f7</code></td>
+                    <td>Modern SaaS admin &amp; high-contrast analytics</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#d946ef;"></span>Fuchsia</span></td>
+                    <td><code class="inline-code">#d946ef</code></td>
+                    <td>Expressive product consoles &amp; design systems</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#8b5cf6;"></span>Violet</span></td>
+                    <td><code class="inline-code">#8b5cf6</code></td>
+                    <td>Developer tools &amp; cloud telemetry platforms</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#6366f1;"></span>Indigo</span></td>
+                    <td><code class="inline-code">#6366f1</code></td>
+                    <td>Enterprise billing &amp; cohort intelligence</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#22c55e;"></span>Emerald</span></td>
+                    <td><span class="ver-pill">#22c55e</span></td>
+                    <td>Default fintech ledger &amp; revenue growth</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#14b8a6;"></span>Teal</span></td>
+                    <td><code class="inline-code">#14b8a6</code></td>
+                    <td>Settlement monitoring &amp; health SLAs</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#3b82f6;"></span>Blue</span></td>
+                    <td><code class="inline-code">#3b82f6</code></td>
+                    <td>Treasury operations &amp; institutional portals</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#06b6d4;"></span>Cyan</span></td>
+                    <td><code class="inline-code">#06b6d4</code></td>
+                    <td>Real-time metrics &amp; infrastructure dashboards</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#f59e0b;"></span>Amber</span></td>
+                    <td><code class="inline-code">#f59e0b</code></td>
+                    <td>Alert queues, approvals &amp; audit workspaces</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#ef4444;"></span>Red</span></td>
+                    <td><code class="inline-code">#ef4444</code></td>
+                    <td>Security ops &amp; risk surveillance views</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#f43f5e;"></span>Rose</span></td>
+                    <td><code class="inline-code">#f43f5e</code></td>
+                    <td>High-priority triage &amp; billing exception portals</td>
+                  </tr>
+                  <tr>
+                    <td><span class="doc-swatch-inline"><span style="background:#ec4899;"></span>Pink</span></td>
+                    <td><code class="inline-code">#ec4899</code></td>
+                    <td>Brand-forward customer engagement consoles</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -440,14 +604,19 @@ const DEFAULT_PRIMARY = "#22c55e" // e.g. "#d946ef" (Fuchsia) or "#a855f7" (Purp
               <h2 class="doc-card-title">9. Font Customization</h2>
             </div>
             <p class="doc-lead">
-              Helios loads <strong>Plus Jakarta Sans</strong> (weights 400–700) for UI headings/copy and <strong>JetBrains Mono</strong> (weights 400–600) with OpenType tabular figures (<code class="inline-code">font-feature-settings: "tnum" 1</code>) for KPI values and ledger columns.
+              Helios loads <strong>Plus Jakarta Sans</strong> (weights 400–700) for UI headings/copy and
+              <strong>JetBrains Mono</strong> (weights 400–600) with OpenType tabular figures (<code
+                class="inline-code">font-feature-settings: "tnum" 1</code>) for KPI values and ledger columns.
             </p>
             <div class="code-box" style="margin-bottom: 16px;">
-              <div class="code-box-bar"><span>Root index.html font link</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
-              <pre class="code-pre"><code>&lt;link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /&gt;</code></pre>
+              <div class="code-box-bar"><span>Root index.html font link</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
+              <pre
+                class="code-pre"><code>&lt;link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /&gt;</code></pre>
             </div>
             <div class="code-box">
-              <div class="code-box-bar"><span>src/index.css (@theme inline font mapping)</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>src/index.css (@theme inline font mapping)</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>@theme inline {
   --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
@@ -462,10 +631,15 @@ const DEFAULT_PRIMARY = "#22c55e" // e.g. "#d946ef" (Fuchsia) or "#a855f7" (Purp
               <h2 class="doc-card-title">10. RTL &amp; Bi-directional Support</h2>
             </div>
             <p class="doc-lead">
-              Helios supports Arabic, Hebrew, Persian, and Urdu layouts out of the box. <code class="inline-code">DashboardLayout</code> applies <code class="inline-code">dir={direction}</code> dynamically and adapts push margins alongside logical Tailwind spacing (<code class="inline-code">start-*</code>, <code class="inline-code">end-*</code>, <code class="inline-code">ps-*</code>, <code class="inline-code">pe-*</code>).
+              Helios supports Arabic, Hebrew, Persian, and Urdu layouts out of the box. <code
+                class="inline-code">DashboardLayout</code> applies <code class="inline-code">dir={direction}</code>
+              dynamically and adapts push margins alongside logical Tailwind spacing (<code
+                class="inline-code">start-*</code>, <code class="inline-code">end-*</code>, <code
+                class="inline-code">ps-*</code>, <code class="inline-code">pe-*</code>).
             </p>
             <div class="code-box">
-              <div class="code-box-bar"><span>src/components/context/themecontext.jsx (line 50)</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>src/components/context/themecontext.jsx (line 50)</span><button
+                  type="button" class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>// Switch default layout direction from "ltr" to "rtl"
 const [direction, setDirection] = useState("rtl")</code></pre>
             </div>
@@ -477,7 +651,8 @@ const [direction, setDirection] = useState("rtl")</code></pre>
               <span class="doc-step">11</span>
               <h2 class="doc-card-title">11. Layout Architecture</h2>
             </div>
-            <p class="doc-lead">All dashboard frame components reside in <code class="inline-code">src/components/Layout/</code>:</p>
+            <p class="doc-lead">All dashboard frame components reside in <code
+                class="inline-code">src/components/Layout/</code>:</p>
             <div class="table-wrap">
               <table class="doc-table">
                 <thead>
@@ -488,12 +663,41 @@ const [direction, setDirection] = useState("rtl")</code></pre>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td><strong>DashboardLayout</strong></td><td><code class="inline-code">src/components/Layout/dashboard.jsx</code></td><td>Shell wrapper managing ambient radial backdrop, sidebar push, sticky navbar state, and <code class="inline-code">&lt;Outlet /&gt;</code> suspense fallback.</td></tr>
-                  <tr><td><strong>Navbar</strong></td><td><code class="inline-code">src/components/Layout/navbar.jsx</code></td><td>Sticky or scrolling header with keyboard search trigger (<code class="inline-code">/</code>), notification popover, profile menu, and theme toggles.</td></tr>
-                  <tr><td><strong>Sidebar</strong></td><td><code class="inline-code">src/components/Layout/sidebar.jsx</code></td><td>Collapsible <code class="inline-code">72px</code> icon rail expanding to <code class="inline-code">256px</code> on hover/toggle, plus mobile slide-over navigation.</td></tr>
-                  <tr><td><strong>Menu Data</strong></td><td><code class="inline-code">src/components/Layout/menudata.jsx</code></td><td>Central <code class="inline-code">menuItems</code> array defining sections, Lucide icons, routes, and submenus.</td></tr>
-                  <tr><td><strong>RightBar</strong></td><td><code class="inline-code">src/components/Layout/rightbar.jsx</code></td><td>Slide-out Theme Customizer drawer (<code class="inline-code">data-lenis-prevent</code>) for Light/Dark mode, LTR/RTL, Sticky/Scroll navbar, and 12 accent presets.</td></tr>
-                  <tr><td><strong>Footer</strong></td><td><code class="inline-code">src/components/Layout/footer.jsx</code></td><td>Bottom workspace footer displaying Helios copyright and quick links.</td></tr>
+                  <tr>
+                    <td><strong>DashboardLayout</strong></td>
+                    <td><code class="inline-code">src/components/Layout/dashboard.jsx</code></td>
+                    <td>Shell wrapper managing ambient radial backdrop, sidebar push, sticky navbar state, and <code
+                        class="inline-code">&lt;Outlet /&gt;</code> suspense fallback.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Navbar</strong></td>
+                    <td><code class="inline-code">src/components/Layout/navbar.jsx</code></td>
+                    <td>Sticky or scrolling header with keyboard search trigger (<code class="inline-code">/</code>),
+                      notification popover, profile menu, and theme toggles.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sidebar</strong></td>
+                    <td><code class="inline-code">src/components/Layout/sidebar.jsx</code></td>
+                    <td>Collapsible <code class="inline-code">72px</code> icon rail expanding to <code
+                        class="inline-code">256px</code> on hover/toggle, plus mobile slide-over navigation.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Menu Data</strong></td>
+                    <td><code class="inline-code">src/components/Layout/menudata.jsx</code></td>
+                    <td>Central <code class="inline-code">menuItems</code> array defining sections, Lucide icons,
+                      routes, and submenus.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>RightBar</strong></td>
+                    <td><code class="inline-code">src/components/Layout/rightbar.jsx</code></td>
+                    <td>Slide-out Theme Customizer drawer (<code class="inline-code">data-lenis-prevent</code>) for
+                      Light/Dark mode, LTR/RTL, Sticky/Scroll navbar, and 12 accent presets.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Footer</strong></td>
+                    <td><code class="inline-code">src/components/Layout/footer.jsx</code></td>
+                    <td>Bottom workspace footer displaying Helios copyright and quick links.</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -505,11 +709,14 @@ const [direction, setDirection] = useState("rtl")</code></pre>
               <span class="doc-step">12</span>
               <h2 class="doc-card-title">12. Routing Setup &amp; Adding Pages</h2>
             </div>
-            <p class="doc-lead">All routes are declared in <code class="inline-code">src/routes/routespath.jsx</code> across <code class="inline-code">STANDALONE_ROUTES</code> and <code class="inline-code">DASHBOARD_ROUTES</code> using <code class="inline-code">React.lazy()</code>.</p>
+            <p class="doc-lead">All routes are declared in <code class="inline-code">src/routes/routespath.jsx</code>
+              across <code class="inline-code">STANDALONE_ROUTES</code> and <code
+                class="inline-code">DASHBOARD_ROUTES</code> using <code class="inline-code">React.lazy()</code>.</p>
 
             <span class="doc-step-label">Step 1: Create a New Dashboard Page</span>
             <div class="code-box">
-              <div class="code-box-bar"><span>src/components/pages/dashboard/budgets.jsx</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>src/components/pages/dashboard/budgets.jsx</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>import Card from '../../ui/card';
 import PageHeader from '../../ui/pageheader';
 
@@ -528,9 +735,11 @@ const Budgets = () =&gt; (
 export default Budgets;</code></pre>
             </div>
 
-            <span class="doc-step-label">Step 2: Register Lazy Route in <code class="inline-code">src/routes/routespath.jsx</code></span>
+            <span class="doc-step-label">Step 2: Register Lazy Route in <code
+                class="inline-code">src/routes/routespath.jsx</code></span>
             <div class="code-box">
-              <div class="code-box-bar"><span>src/routes/routespath.jsx</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>src/routes/routespath.jsx</span><button type="button" class="copy-btn"
+                  data-copy>Copy</button></div>
               <pre class="code-pre"><code>const Budgets = lazy(() =&gt; import('../components/pages/dashboard/budgets'));
 
 const DASHBOARD_ROUTES = [
@@ -539,10 +748,13 @@ const DASHBOARD_ROUTES = [
 ];</code></pre>
             </div>
 
-            <span class="doc-step-label">Step 3: Add Sidebar Entry in <code class="inline-code">src/components/Layout/menudata.jsx</code></span>
+            <span class="doc-step-label">Step 3: Add Sidebar Entry in <code
+                class="inline-code">src/components/Layout/menudata.jsx</code></span>
             <div class="code-box">
-              <div class="code-box-bar"><span>src/components/Layout/menudata.jsx</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
-              <pre class="code-pre"><code>{ title: 'Budgets', icon: &lt;CreditCard size={16} strokeWidth={1.5} /&gt;, path: '/budgets' }</code></pre>
+              <div class="code-box-bar"><span>src/components/Layout/menudata.jsx</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
+              <pre
+                class="code-pre"><code>{ title: 'Budgets', icon: &lt;CreditCard size={16} strokeWidth={1.5} /&gt;, path: '/budgets' }</code></pre>
             </div>
           </article>
 
@@ -552,7 +764,8 @@ const DASHBOARD_ROUTES = [
               <span class="doc-step">13</span>
               <h2 class="doc-card-title">13. Core UI Components Library</h2>
             </div>
-            <p class="doc-lead">Every primitive in <code class="inline-code">src/components/ui/</code> uses pure Tailwind CSS v4 utilities and adapts cleanly to Dark and Light modes:</p>
+            <p class="doc-lead">Every primitive in <code class="inline-code">src/components/ui/</code> uses pure
+              Tailwind CSS v4 utilities and adapts cleanly to Dark and Light modes:</p>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;">
               <code class="inline-code">accordion.jsx</code>
               <code class="inline-code">alerts.jsx</code>
@@ -576,7 +789,8 @@ const DASHBOARD_ROUTES = [
               <code class="inline-code">table.jsx</code>
             </div>
             <div class="code-box">
-              <div class="code-box-bar"><span>Reusable Card + Button + Badge example</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Reusable Card + Button + Badge example</span><button type="button"
+                  class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>import Card from '../ui/card';
 import Button from '../ui/buttons';
 import Badge from '../ui/badges';
@@ -602,10 +816,16 @@ function RevenueSummary() {
               <h2 class="doc-card-title">14. Analytics &amp; Data Charts</h2>
             </div>
             <p class="doc-lead">
-              All visualizations in <code class="inline-code">src/components/ui/charts.jsx</code> run on <strong>Recharts 3</strong> (<code class="inline-code">AreaChart</code>, <code class="inline-code">BarChart</code>, <code class="inline-code">ComposedChart</code>, <code class="inline-code">PieChart</code>, and <code class="inline-code">ScatterChart</code>) inside responsive containers with a shared dark/light <code class="inline-code">CustomTooltip</code> using <code class="inline-code">font-mono tabular-nums</code>.
+              All visualizations in <code class="inline-code">src/components/ui/charts.jsx</code> run on
+              <strong>Recharts 3</strong> (<code class="inline-code">AreaChart</code>, <code
+                class="inline-code">BarChart</code>, <code class="inline-code">ComposedChart</code>, <code
+                class="inline-code">PieChart</code>, and <code class="inline-code">ScatterChart</code>) inside
+              responsive containers with a shared dark/light <code class="inline-code">CustomTooltip</code> using <code
+                class="inline-code">font-mono tabular-nums</code>.
             </p>
             <div class="code-box" style="margin-bottom: 14px;">
-              <div class="code-box-bar"><span>Recharts AreaChart pattern (src/components/ui/charts.jsx)</span><button type="button" class="copy-btn" data-copy>Copy</button></div>
+              <div class="code-box-bar"><span>Recharts AreaChart pattern (src/components/ui/charts.jsx)</span><button
+                  type="button" class="copy-btn" data-copy>Copy</button></div>
               <pre class="code-pre"><code>import { ResponsiveContainer, AreaChart, Area, XAxis, Tooltip } from 'recharts';
 
 &lt;ResponsiveContainer width="100%" height={280}&gt;
@@ -617,7 +837,9 @@ function RevenueSummary() {
 &lt;/ResponsiveContainer&gt;</code></pre>
             </div>
             <p style="margin: 0; font-size: 13.5px; color: var(--text-muted);">
-              Series fixtures live in <code class="inline-code">src/components/mokdata/chartData.json</code> and <code class="inline-code">analyticsData.json</code>, and all chart variants can be previewed at <code class="inline-code">/charts</code>.
+              Series fixtures live in <code class="inline-code">src/components/mokdata/overviewData.json</code> and
+              <code class="inline-code">analyticsData.json</code>, and all chart variants can be previewed at <code
+                class="inline-code">/charts</code>.
             </p>
           </article>
 
@@ -628,14 +850,25 @@ function RevenueSummary() {
               <h2 class="doc-card-title">15. Tables &amp; Mock Data Integration</h2>
             </div>
             <p class="doc-lead">
-              Structured tables in <code class="inline-code">src/components/ui/table.jsx</code> combine sticky headers, search filtering (<code class="inline-code">SearchInput</code>), status badges, and pagination (<code class="inline-code">Pagination</code>). Curated JSON fixtures inside <code class="inline-code">src/components/mokdata/</code> mirror typical REST payloads:
+              Structured tables in <code class="inline-code">src/components/ui/table.jsx</code> combine sticky headers,
+              search filtering (<code class="inline-code">SearchInput</code>), status badges, and pagination (<code
+                class="inline-code">Pagination</code>). Curated JSON fixtures inside <code
+                class="inline-code">src/components/mokdata/</code> mirror typical REST payloads:
             </p>
             <ul class="changelog-list">
-              <li><code class="inline-code">overviewData.json</code> — Workspace KPI totals, cashflow series, and recent activity.</li>
-              <li><code class="inline-code">analyticsData.json</code> — MRR cohort trends, conversion metrics, and segment breakdowns.</li>
-              <li><code class="inline-code">billingData.json</code> &amp; <code class="inline-code">invoicesData.json</code> — Linked treasury accounts, card controls, and invoice status logs.</li>
-              <li><code class="inline-code">securityData.json</code> &amp; <code class="inline-code">verificationData.json</code> — 2FA enrollment, active API keys, session logs, and KYC queues.</li>
-              <li><code class="inline-code">serviceStatusData.json</code>, <code class="inline-code">supportData.json</code>, <code class="inline-code">settingsData.json</code>, <code class="inline-code">chartData.json</code>, <code class="inline-code">tableData.json</code>, and <code class="inline-code">userData.json</code>.</li>
+              <li><code class="inline-code">overviewData.json</code> — Workspace KPI totals, cashflow series, and recent
+                activity.</li>
+              <li><code class="inline-code">analyticsData.json</code> — MRR cohort trends, conversion metrics, and
+                segment breakdowns.</li>
+              <li><code class="inline-code">billingData.json</code> &amp; <code
+                  class="inline-code">invoicesData.json</code> — Linked treasury accounts, card controls, and invoice
+                status logs.</li>
+              <li><code class="inline-code">securityData.json</code> &amp; <code
+                  class="inline-code">verificationData.json</code> — 2FA enrollment, active API keys, session logs, and
+                KYC queues.</li>
+              <li><code class="inline-code">serviceStatusData.json</code>, <code
+                  class="inline-code">supportData.json</code>, <code class="inline-code">settingsData.json</code>, and
+                <code class="inline-code">tableData.json</code>.</li>
             </ul>
           </article>
 
@@ -648,27 +881,42 @@ function RevenueSummary() {
             <div class="doc-faq-list">
               <details class="doc-faq-item" open>
                 <summary>How do I replace the Helios brand logo?</summary>
-                <div class="doc-faq-body">Edit the scalable SVG emblem in <code class="inline-code">src/components/ui/brandlogo.jsx</code> and update the tab icon in <code class="inline-code">public/favicon.svg</code> and root <code class="inline-code">index.html</code>.</div>
+                <div class="doc-faq-body">Replace the logo PNGs in <code class="inline-code">src/assets/logo/</code>
+                  (<code class="inline-code">logo-dark.png</code>, <code class="inline-code">logo-light.png</code>,
+                  <code class="inline-code">logo-sm.png</code>), update <code
+                    class="inline-code">public/logo-sm.png</code>, and adjust sizing in <code
+                    class="inline-code">src/components/ui/brandlogo.jsx</code> and root <code
+                    class="inline-code">index.html</code>.</div>
               </details>
               <details class="doc-faq-item">
                 <summary>How do I swap mock JSON files with live REST or GraphQL APIs?</summary>
-                <div class="doc-faq-body">Replace the static imports from <code class="inline-code">src/components/mokdata/*.json</code> inside page components with React state fetched via <code class="inline-code">fetch</code> or TanStack Query while preserving the same response keys.</div>
+                <div class="doc-faq-body">Replace the static imports from <code
+                    class="inline-code">src/components/mokdata/*.json</code> inside page components with React state
+                  fetched via <code class="inline-code">fetch</code> or TanStack Query while preserving the same
+                  response keys.</div>
               </details>
               <details class="doc-faq-item">
                 <summary>How do I change the default accent color globally?</summary>
-                <div class="doc-faq-body">Update <code class="inline-code">DEFAULT_PRIMARY</code> in <code class="inline-code">src/components/context/themecontext.jsx</code>. All <code class="inline-code">--primary-50</code> through <code class="inline-code">--primary-950</code> CSS variables recompute automatically.</div>
+                <div class="doc-faq-body">Update <code class="inline-code">DEFAULT_PRIMARY</code> in <code
+                    class="inline-code">src/components/context/themecontext.jsx</code>. All <code
+                    class="inline-code">--primary-50</code> through <code class="inline-code">--primary-950</code> CSS
+                  variables recompute automatically.</div>
               </details>
               <details class="doc-faq-item">
                 <summary>How do I enable RTL (Right-to-Left) by default?</summary>
-                <div class="doc-faq-body">Change <code class="inline-code">useState("ltr")</code> to <code class="inline-code">useState("rtl")</code> inside <code class="inline-code">ThemeProvider</code> in <code class="inline-code">src/components/context/themecontext.jsx</code>.</div>
+                <div class="doc-faq-body">Change <code class="inline-code">useState("ltr")</code> to <code
+                    class="inline-code">useState("rtl")</code> inside <code class="inline-code">ThemeProvider</code> in
+                  <code class="inline-code">src/components/context/themecontext.jsx</code>.</div>
               </details>
               <details class="doc-faq-item">
                 <summary>Why won't a custom modal or fixed drawer scroll inside Lenis?</summary>
-                <div class="doc-faq-body">Add the <code class="inline-code">data-lenis-prevent</code> attribute to the scrollable container element so Lenis yields native wheel scrolling inside overlays.</div>
+                <div class="doc-faq-body">Add the <code class="inline-code">data-lenis-prevent</code> attribute to the
+                  scrollable container element so Lenis yields native wheel scrolling inside overlays.</div>
               </details>
               <details class="doc-faq-item">
                 <summary>Is the template fully responsive on mobile and tablets?</summary>
-                <div class="doc-faq-body">Yes. All dashboard layouts, responsive Recharts containers, tables, drawer menus, and both static documentation pages adapt across desktop, tablet, and phone viewports.</div>
+                <div class="doc-faq-body">Yes. All dashboard layouts, responsive Recharts containers, tables, drawer
+                  menus, and both static documentation pages adapt across desktop, tablet, and phone viewports.</div>
               </details>
             </div>
           </article>
@@ -690,20 +938,69 @@ function RevenueSummary() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td><strong>React.js</strong></td><td>Frontend UI Component Runtime</td><td><a href="https://react.dev/" target="_blank" rel="noopener" class="doc-link">react.dev</a></td></tr>
-                  <tr><td><strong>Tailwind CSS v4</strong></td><td>Utility-First CSS Engine</td><td><a href="https://tailwindcss.com/" target="_blank" rel="noopener" class="doc-link">tailwindcss.com</a></td></tr>
-                  <tr><td><strong>Vite</strong></td><td>Next-Generation Frontend Build Tooling</td><td><a href="https://vite.dev/" target="_blank" rel="noopener" class="doc-link">vite.dev</a></td></tr>
-                  <tr><td><strong>React Router v7</strong></td><td>Declarative Client Routing</td><td><a href="https://reactrouter.com/" target="_blank" rel="noopener" class="doc-link">reactrouter.com</a></td></tr>
-                  <tr><td><strong>Recharts</strong></td><td>Composable React SVG Data Charts</td><td><a href="https://recharts.org/" target="_blank" rel="noopener" class="doc-link">recharts.org</a></td></tr>
-                  <tr><td><strong>Headless UI</strong></td><td>Accessible Unstyled Dialog &amp; Menu Primitives</td><td><a href="https://headlessui.com/" target="_blank" rel="noopener" class="doc-link">headlessui.com</a></td></tr>
-                  <tr><td><strong>Lucide React</strong></td><td>Crisp Outline SVG Icon System</td><td><a href="https://lucide.dev/" target="_blank" rel="noopener" class="doc-link">lucide.dev</a></td></tr>
-                  <tr><td><strong>Framer Motion</strong></td><td>Production Motion &amp; Drawer Transitions</td><td><a href="https://motion.dev/" target="_blank" rel="noopener" class="doc-link">motion.dev</a></td></tr>
-                  <tr><td><strong>Lenis</strong></td><td>Smooth Scroll Engine</td><td><a href="https://lenis.darkroom.engineering/" target="_blank" rel="noopener" class="doc-link">lenis.darkroom.engineering</a></td></tr>
-                  <tr><td><strong>Google Fonts</strong></td><td>Plus Jakarta Sans &amp; JetBrains Mono</td><td><a href="https://fonts.google.com/" target="_blank" rel="noopener" class="doc-link">fonts.google.com</a></td></tr>
+                  <tr>
+                    <td><strong>React.js</strong></td>
+                    <td>Frontend UI Component Runtime</td>
+                    <td><a href="https://react.dev/" target="_blank" rel="noopener" class="doc-link">react.dev</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tailwind CSS v4</strong></td>
+                    <td>Utility-First CSS Engine</td>
+                    <td><a href="https://tailwindcss.com/" target="_blank" rel="noopener"
+                        class="doc-link">tailwindcss.com</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Vite</strong></td>
+                    <td>Next-Generation Frontend Build Tooling</td>
+                    <td><a href="https://vite.dev/" target="_blank" rel="noopener" class="doc-link">vite.dev</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>React Router v7</strong></td>
+                    <td>Declarative Client Routing</td>
+                    <td><a href="https://reactrouter.com/" target="_blank" rel="noopener"
+                        class="doc-link">reactrouter.com</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Recharts</strong></td>
+                    <td>Composable React SVG Data Charts</td>
+                    <td><a href="https://recharts.org/" target="_blank" rel="noopener" class="doc-link">recharts.org</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Headless UI</strong></td>
+                    <td>Accessible Unstyled Dialog &amp; Menu Primitives</td>
+                    <td><a href="https://headlessui.com/" target="_blank" rel="noopener"
+                        class="doc-link">headlessui.com</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lucide React</strong></td>
+                    <td>Crisp Outline SVG Icon System</td>
+                    <td><a href="https://lucide.dev/" target="_blank" rel="noopener" class="doc-link">lucide.dev</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Framer Motion</strong></td>
+                    <td>Production Motion &amp; Drawer Transitions</td>
+                    <td><a href="https://motion.dev/" target="_blank" rel="noopener" class="doc-link">motion.dev</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Lenis</strong></td>
+                    <td>Smooth Scroll Engine</td>
+                    <td><a href="https://lenis.darkroom.engineering/" target="_blank" rel="noopener"
+                        class="doc-link">lenis.darkroom.engineering</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Fonts</strong></td>
+                    <td>Plus Jakarta Sans &amp; JetBrains Mono</td>
+                    <td><a href="https://fonts.google.com/" target="_blank" rel="noopener"
+                        class="doc-link">fonts.google.com</a></td>
+                  </tr>
                 </tbody>
               </table>
             </div>
-            <p style="margin: 12px 0 0; font-size: 12.5px; color: var(--text-muted);">Note: Demo avatars and sample visuals are included for preview purposes; replace them with production brand assets before launch.</p>
+            <p style="margin: 12px 0 0; font-size: 12.5px; color: var(--text-muted);">Note: Demo avatars and sample
+              visuals are included for preview purposes; replace them with production brand assets before launch.</p>
           </article>
 
           <!-- 18. Support & Contact -->
@@ -712,9 +1009,11 @@ function RevenueSummary() {
               <span class="doc-step">18</span>
               <h2 class="doc-card-title">18. Support &amp; Contact</h2>
             </div>
-            <p class="doc-lead">We provide dedicated assistance for workspace setup, theme extensions, or build questions:</p>
+            <p class="doc-lead">We provide dedicated assistance for workspace setup, theme extensions, or build
+              questions:</p>
             <ul class="changelog-list" style="margin-bottom: 18px;">
-              <li><strong>Owner / Support Email:</strong> <a href="mailto:vrjalcreations@gmail.com" class="doc-link">vrjalcreations@gmail.com</a></li>
+              <li><strong>Owner / Support Email:</strong> <a href="mailto:vrjalcreations@gmail.com"
+                  class="doc-link">vrjalcreations@gmail.com</a></li>
               <li><strong>Response Time:</strong> Typically within 24 to 48 business hours.</li>
             </ul>
             <div style="display: flex; flex-wrap: wrap; gap: 12px;">

@@ -44,11 +44,9 @@ const Settings = () => {
       desc: 'Pause non-admin workspace access during upgrades',
       value: maintenance,
       onToggle: () => {
-        setMaintenance((prev) => {
-          const next = !prev;
-          toast[next ? 'error' : 'success'](`Maintenance mode ${next ? 'enabled' : 'disabled'}`);
-          return next;
-        });
+        const next = !maintenance;
+        setMaintenance(next);
+        toast[next ? 'error' : 'success'](`Maintenance mode ${next ? 'enabled' : 'disabled'}`);
       },
     },
     {
@@ -57,11 +55,9 @@ const Settings = () => {
       desc: 'Allow new organizations to create workspaces',
       value: userRegistration,
       onToggle: () => {
-        setUserRegistration((prev) => {
-          const next = !prev;
-          toast[next ? 'success' : 'error'](`Self-serve signups ${next ? 'enabled' : 'paused'}`);
-          return next;
-        });
+        const next = !userRegistration;
+        setUserRegistration(next);
+        toast[next ? 'success' : 'error'](`Self-serve signups ${next ? 'enabled' : 'paused'}`);
       },
     },
     {
@@ -70,11 +66,9 @@ const Settings = () => {
       desc: 'Require passkey or 2FA for billing and security changes',
       value: enforceMFA,
       onToggle: () => {
-        setEnforceMFA((prev) => {
-          const next = !prev;
-          toast.success(`Admin MFA enforcement ${next ? 'enabled' : 'disabled'}`);
-          return next;
-        });
+        const next = !enforceMFA;
+        setEnforceMFA(next);
+        toast.success(`Admin MFA enforcement ${next ? 'enabled' : 'disabled'}`);
       },
     },
   ];

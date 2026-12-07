@@ -92,7 +92,7 @@ const Sidebar = ({ isSidebarExpanded, mobileSidebar, setMobileSidebar, isHovered
                                     : 'border-zinc-200 bg-zinc-100 text-zinc-500'
                             )}
                         >
-                            v3.2
+                            v1.0
                         </span>
                     )}
                 </div>

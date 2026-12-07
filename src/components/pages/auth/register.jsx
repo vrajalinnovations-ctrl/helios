@@ -55,7 +55,7 @@ const Register = () => {
         <Input
           id="register-name"
           label="Full name"
-          placeholder="Vraj Makvana"
+          placeholder="Alex Mercer"
           leadingIcon={<User size={16} strokeWidth={1.5} />}
           color="primary"
           size="md"

@@ -65,7 +65,7 @@ src/
     │   ├── alerts.jsx
     │   ├── avatars.jsx
     │   ├── badges.jsx
-    │   ├── brandlogo.jsx          # Helios SVG emblem + wordmark
+    │   ├── brandlogo.jsx          # Helios light/dark/compact PNG brand logo
     │   ├── breadcrumbs.jsx
     │   ├── buttons.jsx
     │   ├── card.jsx               # Unified ambient frosted-glass Card component

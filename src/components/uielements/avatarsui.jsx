@@ -15,12 +15,12 @@ const COLORS = ['primary', 'indigo', 'emerald', 'rose', 'amber', 'cyan', 'purple
 const SIZES = ['xs', 'sm', 'md', 'lg', 'xl', '2xl'];
 
 const MEMBERS = [
-  { name: 'Hir', role: 'Designer', props: { src: img1, bordered: true, color: 'primary' } },
-  { name: 'Vraj', role: 'Developer', props: { type: 'icon', variant: 'soft', color: 'emerald', ring: 'solid', status: 'online' } },
-  { name: 'Riy', role: 'Product Manager', props: { type: 'letter', name: 'Riddhi', variant: 'outline', color: 'rose', ring: 'gradient' } },
-  { name: 'Shu', role: 'QA Engineer', props: { src: img2, rounded: 'md', status: 'busy' } },
-  { name: 'Jay', role: 'Support', props: { type: 'icon', color: 'indigo', ring: 'gradient', elevated: true } },
-  { name: 'Vip', role: 'Operations', props: { type: 'letter', name: 'Vipul', bordered: true, color: 'purple', status: 'idle' } },
+  { name: 'Claire', role: 'Designer', props: { src: img1, bordered: true, color: 'primary' } },
+  { name: 'Alex', role: 'Developer', props: { type: 'icon', variant: 'soft', color: 'emerald', ring: 'solid', status: 'online' } },
+  { name: 'Rachel', role: 'Product Manager', props: { type: 'letter', name: 'Rachel', variant: 'outline', color: 'rose', ring: 'gradient' } },
+  { name: 'Jordan', role: 'QA Engineer', props: { src: img2, rounded: 'md', status: 'busy' } },
+  { name: 'Tyler', role: 'Support', props: { type: 'icon', color: 'indigo', ring: 'gradient', elevated: true } },
+  { name: 'Victor', role: 'Operations', props: { type: 'letter', name: 'Victor', bordered: true, color: 'purple', status: 'idle' } },
 ];
 
 const AvatarUi = () => {
@@ -63,8 +63,8 @@ const AvatarUi = () => {
                 <Avatar src={img2} alt="Member 2" />
                 <Avatar src={img3} alt="Member 3" />
                 <Avatar type="icon" variant="soft" color="primary" icon={<User size={16} strokeWidth={1.5} />} />
-                <Avatar type="letter" name="Amit" variant="outline" color="rose" />
-                <Avatar type="letter" name="Kiran" variant="soft" color="emerald" />
+                <Avatar type="letter" name="Cole" variant="outline" color="rose" />
+                <Avatar type="letter" name="Maya" variant="soft" color="emerald" />
               </Avatar.Group>
 
               <Avatar.Group max={5} size="lg">
@@ -72,8 +72,8 @@ const AvatarUi = () => {
                 <Avatar src={img3} alt="Member 3" />
                 <Avatar src={img1} alt="Member 1" />
                 <Avatar type="icon" color="indigo" />
-                <Avatar type="letter" name="Pooja" />
-                <Avatar type="letter" name="Zara" variant="outline" color="purple" />
+                <Avatar type="letter" name="Elena" />
+                <Avatar type="letter" name="Zoe" variant="outline" color="purple" />
               </Avatar.Group>
             </InnerCard>
 
@@ -156,9 +156,9 @@ const AvatarUi = () => {
               <div>
                 <div className="text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-3">Ring & elevated</div>
                 <div className="flex flex-wrap items-center gap-3">
-                  <Avatar src={img4} alt="Kiran" ring="solid" color="rose" />
-                  <Avatar src={img2} alt="Anuj" ring="solid" color="indigo" />
-                  <Avatar type="letter" name="Dev" color="amber" elevated />
+                  <Avatar src={img4} alt="Claire" ring="solid" color="rose" />
+                  <Avatar src={img2} alt="Nathan" ring="solid" color="indigo" />
+                  <Avatar type="letter" name="Dan" color="amber" elevated />
                 </div>
               </div>
             </div>

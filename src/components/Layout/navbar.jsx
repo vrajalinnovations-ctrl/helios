@@ -40,7 +40,7 @@ const INITIAL_EMAILS = [
     { id: 1, from: 'Maya Lin', subject: 'Q2 billing & portfolio summary', preview: 'Attached the updated MRR & holdings reconciliation sheet', time: '9:42 AM', unread: true },
     { id: 2, from: 'Platform Ops', subject: 'SOC2 verification approved', preview: 'Annual compliance audit package has been signed off', time: '8:15 AM', unread: true },
     { id: 3, from: 'Northstar Labs', subject: 'Added 25 enterprise seats', preview: 'Our engineering org expanded seat capacity for Q3', time: 'Yesterday', unread: true },
-    { id: 4, from: 'Aarav Patel', subject: 'EU-Central cluster update', preview: 'Latency dropped by 14ms after edge routing rollout', time: 'Mon', unread: false },
+    { id: 4, from: 'Ethan Carter', subject: 'EU-Central cluster update', preview: 'Latency dropped by 14ms after edge routing rollout', time: 'Mon', unread: false },
 ];
 
 const POPOVER_TRANSITION = { duration: 0.16, ease: [0.22, 1, 0.36, 1] };
@@ -153,7 +153,7 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
 
                 <div className="min-w-0 hidden sm:block">
                     <p className="text-base lg:text-lg font-medium tracking-tight text-zinc-900 dark:text-zinc-100 truncate leading-snug">
-                        Welcome, <span className="text-primary-600 dark:text-primary-300">Vraj</span>
+                        Welcome, <span className="text-primary-600 dark:text-primary-300">Alex</span>
                     </p>
                     <p className="text-xs text-zinc-500 dark:text-zinc-400 truncate">
                         Here&apos;s your investment &amp; workspace overview
@@ -404,12 +404,12 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                     >
                         <img
                             src={avatarImg}
-                            alt="Vraj Makvana"
+                            alt="Alex Mercer"
                             className="h-7 w-7 rounded-full object-cover ring-1 ring-white/20 shrink-0"
                         />
                         <div className="hidden lg:block text-start leading-tight min-w-0">
                             <p className="text-xs font-medium text-zinc-900 dark:text-zinc-100 truncate">
-                                Vraj Makvana
+                                Alex Mercer
                             </p>
                             <p className="text-xs text-zinc-500 dark:text-zinc-400 truncate">
                                 vrjalcreations@gmail.com
@@ -436,12 +436,12 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                                     <div className="flex items-center gap-3">
                                         <img
                                             src={avatarImg}
-                                            alt="Vraj Makvana"
+                                            alt="Alex Mercer"
                                             className="w-9 h-9 rounded-full object-cover ring-1 ring-white/15 shrink-0"
                                         />
                                         <div className="min-w-0 flex-1">
                                             <p className="text-sm font-medium truncate text-zinc-900 dark:text-zinc-100">
-                                                Vraj Makvana
+                                                Alex Mercer
                                             </p>
                                             <p className="text-xs truncate mt-0.5 text-zinc-500 dark:text-zinc-400">
                                                 vrjalcreations@gmail.com

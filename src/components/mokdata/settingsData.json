@@ -11,7 +11,7 @@
   "serverInfo": [
     {
       "label": "Platform Release",
-      "value": "v1.0.0-LTS"
+      "value": "v1.00-LTS"
     },
     {
       "label": "Runtime Engine",

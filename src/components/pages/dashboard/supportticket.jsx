@@ -82,7 +82,7 @@ const SupportTicket = () => {
                 ...(t.replies || []),
                 {
                   from: 'admin',
-                  name: 'Vraj (Operations)',
+                  name: 'Alex (Operations)',
                   message,
                   time: 'Just now',
                 },

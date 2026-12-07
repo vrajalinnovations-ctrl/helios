@@ -138,6 +138,98 @@ body {
   }
 }
 
+@keyframes toast-enter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -18px, 0);
+    filter: blur(4px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+}
+
+@keyframes toast-exit {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -12px, 0);
+    filter: blur(3px);
+  }
+}
+
+@keyframes toast-icon-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.toast-enter {
+  animation: toast-enter 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.toast-exit {
+  animation: toast-exit 0.24s cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+.toast-icon-pop {
+  animation: toast-icon-pop 0.38s 0.06s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+[data-rht-toaster] > div {
+  transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@keyframes toast-shrink {
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.toast-progress {
+  transform-origin: left;
+  animation: toast-shrink linear forwards;
+}
+
+[dir="rtl"] .toast-progress {
+  transform-origin: right;
+}
+
+[data-rht-toaster]:hover .toast-progress {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast-enter,
+  .toast-exit,
+  .toast-icon-pop,
+  .toast-progress {
+    animation-duration: 0.01ms !important;
+  }
+
+  [data-rht-toaster] > div {
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @keyframes ripple {
   0% {
     transform: scale(0.1);

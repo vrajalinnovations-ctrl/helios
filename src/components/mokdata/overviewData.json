@@ -290,7 +290,7 @@
     { "id": "WS-105", "name": "Orbit Logistics", "tier": "Growth", "seats": 52, "spend": "$1,290", "usage": "69%", "status": "Healthy" }
   ],
   "teamRoster": [
-    { "name": "Aarav Patel", "role": "Platform Lead", "status": "Online", "avatarKey": "img1" },
+    { "name": "Ethan Carter", "role": "Platform Lead", "status": "Online", "avatarKey": "img1" },
     { "name": "Maya Lin", "role": "Billing Ops", "status": "Online", "avatarKey": "img2" },
     { "name": "Liam Brooks", "role": "Site Reliability", "status": "On Call", "avatarKey": "img4" },
     { "name": "Sofia Gomez", "role": "Customer Success", "status": "Busy", "avatarKey": "img5" }

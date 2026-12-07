@@ -47,14 +47,13 @@ const WalletBalances = () => {
   const itemsPerPage = 6;
 
   const handleToggleStatus = (accountId) => {
+    const target = accounts.find((acc) => acc.id === accountId);
+    if (!target) return;
+    const newStatus = target.status === 'Active' ? 'Frozen' : 'Active';
     setAccounts((prev) =>
-      prev.map((acc) => {
-        if (acc.id !== accountId) return acc;
-        const newStatus = acc.status === 'Active' ? 'Frozen' : 'Active';
-        toast.success(`${acc.user} billing status set to ${newStatus}`);
-        return { ...acc, status: newStatus };
-      })
+      prev.map((acc) => (acc.id === accountId ? { ...acc, status: newStatus } : acc))
     );
+    toast.success(`${target.user} billing status set to ${newStatus}`);
   };
 
   const handleCopy = async (id) => {
