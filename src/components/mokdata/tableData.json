@@ -1,0 +1,487 @@
+{
+  "approvalQueue": [
+    {
+      "id": "REQ-1092",
+      "user": "Northstar Labs",
+      "amount": "$12,500.00",
+      "address": "Partner Payout • ACH •••• 4481",
+      "time": "12 mins ago",
+      "riskScore": "Low"
+    },
+    {
+      "id": "REQ-1088",
+      "user": "Aether AI",
+      "amount": "$4,250.00",
+      "address": "Enterprise Refund • Visa •••• 9012",
+      "time": "45 mins ago",
+      "riskScore": "High"
+    },
+    {
+      "id": "REQ-1081",
+      "user": "Verve Commerce",
+      "amount": "$2,840.00",
+      "address": "Credit Rebate • SEPA •••• 3120",
+      "time": "2 hours ago",
+      "riskScore": "Medium"
+    },
+    {
+      "id": "REQ-1079",
+      "user": "Kinetix Cloud",
+      "amount": "$1,680.00",
+      "address": "Vendor Settlement • Wire •••• 7740",
+      "time": "4 hours ago",
+      "riskScore": "Low"
+    }
+  ],
+  "approvalAlerts": [
+    {
+      "id": "ALT-1",
+      "title": "High-Value Refund Deviation",
+      "severity": "High",
+      "time": "Just now",
+      "subject": "Aether AI",
+      "amount": "$4,250.00",
+      "detail": "Requested refund exceeds 30-day workspace credit baseline by 310%. Manual admin sign-off recommended."
+    },
+    {
+      "id": "ALT-2",
+      "title": "Batch Payout Volume Notice",
+      "severity": "Medium",
+      "time": "15m ago",
+      "subject": "Partner Settlements",
+      "amount": "$50,000.00",
+      "detail": "Cumulative 24h partner payouts crossed threshold. Operating reserve coverage remains healthy at 94.2%."
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "date": "2026-05-20 11:42",
+      "pair": "BTC/USDT",
+      "type": "Limit",
+      "side": "BUY",
+      "price": "68,250.00",
+      "amount": "0.5000 BTC",
+      "filled": "0%",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "date": "2026-05-20 10:15",
+      "pair": "ETH/USDT",
+      "type": "Market",
+      "side": "SELL",
+      "price": "3,452.10",
+      "amount": "4.2000 ETH",
+      "filled": "100%",
+      "status": "Executed"
+    },
+    {
+      "id": 3,
+      "date": "2026-06-04 12:55",
+      "pair": "NIFTY/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "35,000.00",
+      "amount": "50 NIFTY",
+      "filled": "80%",
+      "status": "Pending"
+    },
+    {
+      "id": 4,
+      "date": "2026-05-19 16:30",
+      "pair": "BTC/USDT",
+      "type": "Market",
+      "side": "SELL",
+      "price": "67,890.00",
+      "amount": "1.0000 BTC",
+      "filled": "100%",
+      "status": "Executed"
+    },
+    {
+      "id": 5,
+      "date": "2026-05-19 16:30",
+      "pair": "SENSEX/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "85,432.32",
+      "amount": "15 SENSEX",
+      "filled": "90%",
+      "status": "Pending"
+    },
+    {
+      "id": 6,
+      "date": "2026-06-04 12:55",
+      "pair": "NIFTY/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "35,000.00",
+      "amount": "50 NIFTY",
+      "filled": "80%",
+      "status": "Pending"
+    },
+    {
+      "id": 7,
+      "date": "2026-05-19 16:30",
+      "pair": "SENSEX/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "85,432.32",
+      "amount": "15 SENSEX",
+      "filled": "90%",
+      "status": "Pending"
+    },
+    {
+      "id": 8,
+      "date": "2026-06-04 12:55",
+      "pair": "NIFTY/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "35,000.00",
+      "amount": "50 NIFTY",
+      "filled": "80%",
+      "status": "Pending"
+    },
+    {
+      "id": 9,
+      "date": "2026-05-19 16:30",
+      "pair": "SENSEX/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "85,432.32",
+      "amount": "15 SENSEX",
+      "filled": "90%",
+      "status": "Pending"
+    },
+    {
+      "id": 10,
+      "date": "2026-06-04 12:55",
+      "pair": "NIFTY/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "35,000.00",
+      "amount": "50 NIFTY",
+      "filled": "80%",
+      "status": "Pending"
+    },
+    {
+      "id": 11,
+      "date": "2026-05-19 16:30",
+      "pair": "SENSEX/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "85,432.32",
+      "amount": "15 SENSEX",
+      "filled": "90%",
+      "status": "Pending"
+    },
+    {
+      "id": 12,
+      "date": "2026-06-04 12:55",
+      "pair": "NIFTY/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "35,000.00",
+      "amount": "50 NIFTY",
+      "filled": "80%",
+      "status": "Pending"
+    },
+    {
+      "id": 13,
+      "date": "2026-05-19 16:30",
+      "pair": "SENSEX/INR",
+      "type": "Market",
+      "side": "BUY",
+      "price": "85,432.32",
+      "amount": "15 SENSEX",
+      "filled": "90%",
+      "status": "Pending"
+    }
+  ],
+  "sampleTransactions": [
+    {
+      "id": 1,
+      "txid": "TX8A2F915SKS4F44S4FG4RW4D1",
+      "type": "Deposit",
+      "coin": "BTC",
+      "amount": "+0.5000 BTC",
+      "address": "bc1q8a2f91x2...9d32",
+      "date": "2026-05-20 11:42",
+      "status": "Completed"
+    },
+    {
+      "id": 2,
+      "txid": "WW54ED14S4RF4554D4TX7D4B33",
+      "type": "Withdrawal",
+      "coin": "ETH",
+      "amount": "2.5000 ETH",
+      "address": "0x7d4b33a89...91ef",
+      "date": "2026-05-20 09:15",
+      "status": "Processing"
+    },
+    {
+      "id": 3,
+      "txid": "TX1K9M55DSKJS4F4QES4FSF456",
+      "type": "Deposit",
+      "coin": "USDT",
+      "amount": "50,000 USDT",
+      "address": "TRX1k9m55...7f2e",
+      "date": "2026-05-19 16:30",
+      "status": "Completed"
+    },
+    {
+      "id": 4,
+      "txid": "TX9Z8X22DSKJS4F4SDDAWDFSDF",
+      "type": "Withdrawal",
+      "coin": "BTC",
+      "amount": "-10.5000 BTC",
+      "address": "bc1q9z8x22...1ab3",
+      "date": "2026-05-18 14:12",
+      "status": "Failed"
+    }
+  ],
+  "tradingPairs": [
+    {
+      "id": 1,
+      "pair": "BTC/USDT",
+      "baseAsset": "BTC",
+      "quoteAsset": "USDT",
+      "price": "68,540.00",
+      "change": "+3.42",
+      "high": "69,210.00",
+      "low": "66,890.00",
+      "volume": "82,400,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 2,
+      "pair": "ETH/USDT",
+      "baseAsset": "ETH",
+      "quoteAsset": "USDT",
+      "price": "3,820.50",
+      "change": "+2.81",
+      "high": "3,890.00",
+      "low": "3,710.00",
+      "volume": "45,200,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 3,
+      "pair": "SOL/USDT",
+      "baseAsset": "SOL",
+      "quoteAsset": "USDT",
+      "price": "145.80",
+      "change": "-1.12",
+      "high": "149.50",
+      "low": "143.20",
+      "volume": "28,600,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 4,
+      "pair": "ADA/USDT",
+      "baseAsset": "ADA",
+      "quoteAsset": "USDT",
+      "price": "0.64",
+      "change": "+0.45",
+      "high": "0.65",
+      "low": "0.62",
+      "volume": "12,300,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 5,
+      "pair": "DOT/USDT",
+      "baseAsset": "DOT",
+      "quoteAsset": "USDT",
+      "price": "5.29",
+      "change": "-2.15",
+      "high": "5.45",
+      "low": "5.18",
+      "volume": "8,750,000",
+      "market": "Spot",
+      "status": "Paused",
+      "type": "Crypto"
+    },
+    {
+      "id": 6,
+      "pair": "LINK/USDT",
+      "baseAsset": "LINK",
+      "quoteAsset": "USDT",
+      "price": "14.25",
+      "change": "+5.67",
+      "high": "14.50",
+      "low": "13.80",
+      "volume": "6,900,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 7,
+      "pair": "BTC/ETH",
+      "baseAsset": "BTC",
+      "quoteAsset": "ETH",
+      "price": "17.94",
+      "change": "+0.58",
+      "high": "18.10",
+      "low": "17.70",
+      "volume": "3,200,000",
+      "market": "Cross",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 8,
+      "pair": "ETH/BTC",
+      "baseAsset": "ETH",
+      "quoteAsset": "BTC",
+      "price": "0.0557",
+      "change": "-0.62",
+      "high": "0.0562",
+      "low": "0.0551",
+      "volume": "1,800,000",
+      "market": "Cross",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 9,
+      "pair": "MATIC/USDT",
+      "baseAsset": "MATIC",
+      "quoteAsset": "USDT",
+      "price": "0.52",
+      "change": "-3.85",
+      "high": "0.55",
+      "low": "0.51",
+      "volume": "5,400,000",
+      "market": "Spot",
+      "status": "Halted",
+      "type": "Crypto"
+    },
+    {
+      "id": 10,
+      "pair": "AVAX/USDT",
+      "baseAsset": "AVAX",
+      "quoteAsset": "USDT",
+      "price": "32.15",
+      "change": "+1.90",
+      "high": "32.80",
+      "low": "31.40",
+      "volume": "9,600,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 11,
+      "pair": "BNB/USDT",
+      "baseAsset": "BNB",
+      "quoteAsset": "USDT",
+      "price": "620.30",
+      "change": "+0.75",
+      "high": "625.00",
+      "low": "615.20",
+      "volume": "15,800,000",
+      "market": "Spot",
+      "status": "Active",
+      "type": "Crypto"
+    },
+    {
+      "id": 12,
+      "pair": "XRP/USDT",
+      "baseAsset": "XRP",
+      "quoteAsset": "USDT",
+      "price": "0.48",
+      "change": "-0.32",
+      "high": "0.49",
+      "low": "0.47",
+      "volume": "7,200,000",
+      "market": "Spot",
+      "status": "Paused",
+      "type": "Crypto"
+    }
+  ],
+  "transactions": [
+    {
+      "txid": "TX-20260605-001",
+      "type": "Deposit",
+      "coin": "BTC",
+      "amount": "0.50000000 BTC",
+      "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+      "date": "2026-06-05 14:22:18",
+      "status": "Completed"
+    },
+    {
+      "txid": "TX-20260605-002",
+      "type": "Withdrawal",
+      "coin": "ETH",
+      "amount": "12.50000000 ETH",
+      "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f2bD18",
+      "date": "2026-06-05 13:45:02",
+      "status": "Completed"
+    },
+    {
+      "txid": "TX-20260605-003",
+      "type": "Deposit",
+      "coin": "USDT",
+      "amount": "1,250.00 USDT",
+      "address": "0xAb5801a7D398351b8bE11C439e05C5B3259aeC9B",
+      "date": "2026-06-05 12:10:55",
+      "status": "Processing"
+    },
+    {
+      "txid": "TX-20260605-004",
+      "type": "Withdrawal",
+      "coin": "BTC",
+      "amount": "0.25000000 BTC",
+      "address": "1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+      "date": "2026-06-05 11:30:21",
+      "status": "Completed"
+    },
+    {
+      "txid": "TX-20260605-005",
+      "type": "Deposit",
+      "coin": "SOL",
+      "amount": "125.00000000 SOL",
+      "address": "7EcDhSYGxXyscszYEp35KHN8vvw3svAuSYRKqXKCFvVb",
+      "date": "2026-06-05 10:05:44",
+      "status": "Failed"
+    },
+    {
+      "txid": "TX-20260605-006",
+      "type": "Deposit",
+      "coin": "ETH",
+      "amount": "5.00000000 ETH",
+      "address": "0x4838B106FCe9647Bdf1E7877BF73cE8B0BAD5f97",
+      "date": "2026-06-04 22:15:33",
+      "status": "Completed"
+    },
+    {
+      "txid": "TX-20260605-007",
+      "type": "Withdrawal",
+      "coin": "USDT",
+      "amount": "500.00 USDT",
+      "address": "0xE92AfAdd2cC5C6E02b5a3C9EF0b9c5c00fC875c0",
+      "date": "2026-06-04 18:42:09",
+      "status": "Processing"
+    },
+    {
+      "txid": "TX-20260605-008",
+      "type": "Withdrawal",
+      "coin": "SOL",
+      "amount": "50.00000000 SOL",
+      "address": "DRpbCBMxVnDK7maPMoNCwP3QH1s2kFYoYj7T8LQKvBZM",
+      "date": "2026-06-04 15:20:17",
+      "status": "Completed"
+    }
+  ]
+}

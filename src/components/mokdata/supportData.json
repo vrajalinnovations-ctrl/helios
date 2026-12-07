@@ -1,0 +1,90 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "user": "Aisha Sharma",
+      "organization": "Northstar Labs",
+      "email": "aisha@northstar.io",
+      "title": "Invoice #8841 VAT Number Update",
+      "category": "Billing",
+      "priority": "High",
+      "status": "Open",
+      "time": "10 mins ago",
+      "message": "We updated our EU VAT registration ID and need our latest Enterprise Annual invoice re-issued with the new tax details before quarter close.",
+      "replies": [
+        {
+          "from": "admin",
+          "name": "Maya (Billing Ops)",
+          "message": "Hi Aisha, I've updated your tax profile on Northstar Labs and queued a regenerated PDF invoice.",
+          "time": "5 mins ago"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "user": "Rahul Verma",
+      "organization": "Kinetix Cloud",
+      "email": "rahul@kinetix.dev",
+      "title": "Organization Verification Document Resubmission",
+      "category": "Verification",
+      "priority": "Medium",
+      "status": "Pending",
+      "time": "1 hour ago",
+      "message": "Our certificate of incorporation was flagged for cropped edges. I uploaded the full uncropped PDF copy—could your compliance team re-check it?",
+      "replies": []
+    },
+    {
+      "id": 3,
+      "user": "Vraj Makvana",
+      "organization": "Verve Commerce",
+      "email": "vraj@verve.shop",
+      "title": "Reset Hardware Passkey for Admin Account",
+      "category": "Security",
+      "priority": "High",
+      "status": "Closed",
+      "time": "Yesterday",
+      "message": "I replaced my workstation and need our secondary SAML recovery key enabled so I can enroll a new WebAuthn passkey.",
+      "replies": [
+        {
+          "from": "admin",
+          "name": "Liam (Security Ops)",
+          "message": "Hi Vraj, recovery enrollment has been verified and enabled on your workspace. Please add your new passkey under Security.",
+          "time": "Yesterday"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "user": "Priya Patel",
+      "organization": "Orbit Logistics",
+      "email": "priya@orbitfreight.com",
+      "title": "Webhook Retry Queue Delay in EU-West",
+      "category": "Technical",
+      "priority": "High",
+      "status": "Open",
+      "time": "25 mins ago",
+      "message": "Our billing webhook endpoint returned a brief 502 during deployment and events seem delayed in the retry queue. Can you flush or replay the last batch?",
+      "replies": []
+    },
+    {
+      "id": 5,
+      "user": "Ankit Desai",
+      "organization": "Aether AI",
+      "email": "ankit@aether.ai",
+      "title": "Enterprise API Burst Quota Increase",
+      "category": "Technical",
+      "priority": "Medium",
+      "status": "Pending",
+      "time": "2 hours ago",
+      "message": "We're onboarding 120 new seats this week and hitting the default 2,000 req/min ingestion limit. Looking to raise our workspace cap to 10,000 req/min.",
+      "replies": [
+        {
+          "from": "admin",
+          "name": "Aarav (Platform Lead)",
+          "message": "Hi Ankit, we've applied a temporary 5,000 req/min burst override while Billing finalizes your tier addendum.",
+          "time": "1 hour ago"
+        }
+      ]
+    }
+  ]
+}

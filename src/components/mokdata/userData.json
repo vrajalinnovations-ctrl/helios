@@ -1,0 +1,37 @@
+{
+  "userInfo": [
+    {
+      "title": "UID",
+      "value": "58547458",
+      "iconName": "Hash",
+      "hasAction": true
+    },
+    {
+      "title": "Identity Verification",
+      "value": "Verified",
+      "iconName": "MdVerifiedUser",
+      "isVerified": true
+    },
+    {
+      "title": "Security Status",
+      "value": "Medium",
+      "iconName": "Shield"
+    },
+    {
+      "title": "Time Zone",
+      "value": "(UTC+5:30) Asia/Kolkata",
+      "iconName": "Globe"
+    },
+    {
+      "title": "Referral Code",
+      "value": "58547458",
+      "iconName": "User",
+      "hasAction": true
+    }
+  ],
+  "userProfile": {
+    "name": "Vraj Makvana",
+    "role": "Cryptocurrency Trader",
+    "badge": "PRO"
+  }
+}

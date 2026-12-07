@@ -1,0 +1,216 @@
+{
+  "summaryCards": [
+    {
+      "id": "score",
+      "label": "Security Posture",
+      "value": "94 / 100",
+      "badge": "Robust",
+      "note": "4/4 controls active",
+      "iconKey": "ShieldCheck",
+      "tone": "primary"
+    },
+    {
+      "id": "keys",
+      "label": "Active API Tokens",
+      "value": "4 Keys",
+      "badge": "Scoped",
+      "note": "Last rotated 3d ago",
+      "iconKey": "KeyRound",
+      "tone": "info"
+    },
+    {
+      "id": "mfa",
+      "label": "MFA & SSO Coverage",
+      "value": "98.5%",
+      "badge": "Enforced",
+      "note": "197 of 200 members",
+      "iconKey": "Lock",
+      "tone": "success"
+    },
+    {
+      "id": "threats",
+      "label": "Blocked Attempts (7d)",
+      "value": "14 Blocked",
+      "badge": "Auto-mitigated",
+      "note": "0 unresolved alerts",
+      "iconKey": "AlertTriangle",
+      "tone": "warning"
+    }
+  ],
+  "securityPolicies": [
+    {
+      "id": "mfa",
+      "title": "Mandatory Two-Factor Authentication (2FA)",
+      "description": "Require authenticator or passkey verification for admin actions, API creation, and billing changes.",
+      "enabled": true,
+      "iconKey": "KeyRound"
+    },
+    {
+      "id": "ip",
+      "title": "IP Allowlist Enforcement",
+      "description": "Restrict workspace console access to approved corporate VPN and office CIDR ranges.",
+      "enabled": false,
+      "iconKey": "Globe"
+    },
+    {
+      "id": "sso",
+      "title": "SAML 2.0 Single Sign-On",
+      "description": "Authenticate organization members through Okta, Azure AD, or Google Workspace identity providers.",
+      "enabled": true,
+      "iconKey": "ShieldCheck"
+    },
+    {
+      "id": "webhook",
+      "title": "Real-time Audit Stream",
+      "description": "Forward signed security and role-change events directly to your SIEM collector.",
+      "enabled": true,
+      "iconKey": "Webhook"
+    }
+  ],
+  "activeSessions": [
+    {
+      "id": "SES-01",
+      "device": "MacBook Pro • Chrome 134",
+      "location": "New York, USA",
+      "ip": "192.168.1.45",
+      "status": "Current Session",
+      "time": "Active now",
+      "deviceType": "desktop"
+    },
+    {
+      "id": "SES-02",
+      "device": "iPhone 15 Pro • Safari",
+      "location": "London, UK",
+      "ip": "82.16.204.11",
+      "status": "Authorized",
+      "time": "2 hours ago",
+      "deviceType": "mobile"
+    },
+    {
+      "id": "SES-03",
+      "device": "Workstation • Edge",
+      "location": "Singapore",
+      "ip": "210.14.88.99",
+      "status": "Authorized",
+      "time": "Yesterday, 14:22",
+      "deviceType": "desktop"
+    },
+    {
+      "id": "SES-04",
+      "device": "Ubuntu CI Runner • CLI",
+      "location": "Frankfurt, DE",
+      "ip": "18.192.44.12",
+      "status": "Authorized",
+      "time": "May 18, 19:04",
+      "deviceType": "terminal"
+    },
+    {
+      "id": "SES-05",
+      "device": "iPad Air • Workspace App",
+      "location": "Toronto, CA",
+      "ip": "142.118.90.4",
+      "status": "Authorized",
+      "time": "May 17, 11:10",
+      "deviceType": "mobile"
+    }
+  ],
+  "securityLogs": [
+    {
+      "id": "LOG-901",
+      "event": "API Token Rotated (Analytics Ingest)",
+      "status": "Success",
+      "ip": "192.168.1.45",
+      "actor": "vraj@workspace.io",
+      "time": "May 20, 2026, 09:12"
+    },
+    {
+      "id": "LOG-902",
+      "event": "2FA Passkey Verification Passed",
+      "status": "Success",
+      "ip": "192.168.1.45",
+      "actor": "vraj@workspace.io",
+      "time": "May 20, 2026, 08:30"
+    },
+    {
+      "id": "LOG-903",
+      "event": "Unrecognized IP Login Blocked",
+      "status": "Blocked",
+      "ip": "203.0.113.5",
+      "actor": "ops-admin@workspace.io",
+      "time": "May 19, 2026, 22:15"
+    },
+    {
+      "id": "LOG-904",
+      "event": "SAML SSO Certificate Verified",
+      "status": "Success",
+      "ip": "82.16.204.11",
+      "actor": "maya@workspace.io",
+      "time": "May 19, 2026, 16:40"
+    },
+    {
+      "id": "LOG-905",
+      "event": "Rate-Limited Token Request Rejected",
+      "status": "Blocked",
+      "ip": "198.51.100.42",
+      "actor": "anonymous",
+      "time": "May 18, 2026, 13:05"
+    },
+    {
+      "id": "LOG-906",
+      "event": "RBAC Role Policy Updated (Billing)",
+      "status": "Success",
+      "ip": "192.168.1.45",
+      "actor": "vraj@workspace.io",
+      "time": "May 17, 2026, 10:18"
+    }
+  ],
+  "apiTokens": [
+    {
+      "id": "TOK-1",
+      "name": "Production Telemetry Key",
+      "prefix": "sk_live_98f2...41a9",
+      "scope": "Read & Write",
+      "lastUsed": "4 mins ago"
+    },
+    {
+      "id": "TOK-2",
+      "name": "BI Warehouse Sync",
+      "prefix": "sk_live_3c10...88d2",
+      "scope": "Read Only",
+      "lastUsed": "1 hour ago"
+    },
+    {
+      "id": "TOK-3",
+      "name": "Billing Webhook Verifier",
+      "prefix": "whsec_71e4...9b0c",
+      "scope": "Webhooks",
+      "lastUsed": "Yesterday"
+    }
+  ],
+  "roleMatrix": [
+    {
+      "role": "Workspace Owner",
+      "members": 3,
+      "access": "Full Billing, Security & Console",
+      "coverage": 100
+    },
+    {
+      "role": "Operations Admin",
+      "members": 8,
+      "access": "Approvals, Tickets & Telemetry",
+      "coverage": 82
+    },
+    {
+      "role": "Billing Manager",
+      "members": 5,
+      "access": "Invoices, Plans & Payouts",
+      "coverage": 58
+    },
+    {
+      "role": "Analyst (Read-Only)",
+      "members": 18,
+      "access": "Dashboards & CSV Exports",
+      "coverage": 35
+    }
+  ]
+}

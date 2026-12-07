@@ -1,0 +1,133 @@
+{
+  "summaryCards": [
+    {
+      "id": "total",
+      "title": "Total Account Reserves",
+      "value": "$1,458,690",
+      "iconKey": "CreditCard",
+      "tone": "primary",
+      "change": "+8.4%",
+      "up": true,
+      "badge": "All Accounts",
+      "context": "3,842 workspaces • 4,120 billing profiles"
+    },
+    {
+      "id": "orgs",
+      "title": "Active Billing Orgs",
+      "value": "2,840",
+      "iconKey": "Users",
+      "tone": "info",
+      "change": "+128",
+      "up": true,
+      "badge": "This Month",
+      "context": "Avg. $513 balance per org"
+    },
+    {
+      "id": "committed",
+      "title": "Annual Committed ARR",
+      "value": "$842,500",
+      "iconKey": "Lock",
+      "tone": "warning",
+      "change": "+4.2%",
+      "up": true,
+      "badge": "58% Locked",
+      "context": "642 annual enterprise contracts"
+    },
+    {
+      "id": "credits",
+      "title": "Prepaid Usage Credits",
+      "value": "$194,200",
+      "iconKey": "Layers",
+      "tone": "success",
+      "change": "+$12,400",
+      "up": true,
+      "badge": "Active Pool",
+      "context": "API & storage metering credits"
+    }
+  ],
+  "assetDistributionData": [
+    { "name": "Enterprise", "balance": 642000 },
+    { "name": "Growth", "balance": 418000 },
+    { "name": "Starter", "balance": 204000 },
+    { "name": "API Credits", "balance": 124000 },
+    { "name": "Storage", "balance": 70690 }
+  ],
+  "allocationData": [
+    { "name": "Enterprise Plans", "value": 44, "color": "var(--primary-color)" },
+    { "name": "Growth Plans", "value": 29, "color": "#3b82f6" },
+    { "name": "Starter Plans", "value": 14, "color": "#f59e0b" },
+    { "name": "Add-on Credits", "value": 13, "color": "#8b5cf6" }
+  ],
+  "walletData": [
+    {
+      "id": "ACC-201",
+      "user": "Northstar Labs",
+      "email": "billing@northstar.io",
+      "plan": "Enterprise",
+      "balance": "$48,200.00",
+      "creditLimit": "$60,000",
+      "accountId": "acct_1Nstar948201",
+      "status": "Active"
+    },
+    {
+      "id": "ACC-202",
+      "user": "Verve Commerce",
+      "email": "finance@verve.shop",
+      "plan": "Enterprise",
+      "balance": "$32,850.00",
+      "creditLimit": "$45,000",
+      "accountId": "acct_1Verve881034",
+      "status": "Active"
+    },
+    {
+      "id": "ACC-203",
+      "user": "Kinetix Cloud",
+      "email": "ops@kinetix.dev",
+      "plan": "Growth",
+      "balance": "$9,420.00",
+      "creditLimit": "$15,000",
+      "accountId": "acct_1Kinetix44019",
+      "status": "Active"
+    },
+    {
+      "id": "ACC-204",
+      "user": "Aether AI",
+      "email": "accounts@aether.ai",
+      "plan": "Enterprise",
+      "balance": "$18,140.00",
+      "creditLimit": "$25,000",
+      "accountId": "acct_1Aether71902",
+      "status": "Frozen"
+    },
+    {
+      "id": "ACC-205",
+      "user": "Orbit Logistics",
+      "email": "ap@orbitfreight.com",
+      "plan": "Growth",
+      "balance": "$6,780.00",
+      "creditLimit": "$12,000",
+      "accountId": "acct_1Orbit552019",
+      "status": "Active"
+    },
+    {
+      "id": "ACC-206",
+      "user": "Lumen Studio",
+      "email": "hello@lumen.design",
+      "plan": "Starter",
+      "balance": "$2,150.00",
+      "creditLimit": "$5,000",
+      "accountId": "acct_1Lumen904412",
+      "status": "Suspended"
+    },
+    {
+      "id": "ACC-207",
+      "user": "Cobalt Systems",
+      "email": "billing@cobalt.io",
+      "plan": "Growth",
+      "balance": "$11,600.00",
+      "creditLimit": "$18,000",
+      "accountId": "acct_1Cobalt31088",
+      "status": "Active"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "summaryCards": [
+    {
+      "id": "total",
+      "title": "Total Submissions",
+      "value": "1,847",
+      "iconKey": "Users",
+      "tone": "primary",
+      "change": "+124",
+      "up": true,
+      "badge": "All Time",
+      "context": "Avg. 154 verifications per month"
+    },
+    {
+      "id": "pending",
+      "title": "Pending Review",
+      "value": "42",
+      "iconKey": "Clock",
+      "tone": "warning",
+      "change": "+8",
+      "up": true,
+      "badge": "Queue",
+      "context": "Median review SLA: 22 mins"
+    },
+    {
+      "id": "approved",
+      "title": "Verified Orgs",
+      "value": "1,689",
+      "iconKey": "UserCheck",
+      "tone": "success",
+      "change": "91.4%",
+      "up": true,
+      "badge": "Compliant",
+      "context": "Business & domain verified"
+    },
+    {
+      "id": "rejected",
+      "title": "Flagged / Rejected",
+      "value": "116",
+      "iconKey": "UserX",
+      "tone": "danger",
+      "change": "-4.2%",
+      "up": true,
+      "badge": "6.3% Rate",
+      "context": "Missing tax ID or domain proof"
+    }
+  ],
+  "kycApplications": [
+    {
+      "id": "VER-101",
+      "user": "Vraj Makvana",
+      "organization": "Northstar Labs Inc.",
+      "email": "vraj@northstar.io",
+      "type": "Business Registration",
+      "country": "US",
+      "submitted": "2026-06-05",
+      "status": "Pending",
+      "risk": "Low",
+      "docs": 2
+    },
+    {
+      "id": "VER-102",
+      "user": "Aayush Roy",
+      "organization": "Kinetix Cloud Ltd.",
+      "email": "aayush@kinetix.dev",
+      "type": "Domain & Tax ID",
+      "country": "UK",
+      "submitted": "2026-06-04",
+      "status": "Pending",
+      "risk": "Medium",
+      "docs": 3
+    },
+    {
+      "id": "VER-103",
+      "user": "Pratham Danej",
+      "organization": "Verve Commerce",
+      "email": "pratham@verve.shop",
+      "type": "SOC2 & Entity Proof",
+      "country": "IN",
+      "submitted": "2026-06-04",
+      "status": "Approved",
+      "risk": "Low",
+      "docs": 2
+    },
+    {
+      "id": "VER-104",
+      "user": "Rahul Devmurari",
+      "organization": "Cobalt Systems",
+      "email": "rahul@cobalt.io",
+      "type": "Business Registration",
+      "country": "CA",
+      "submitted": "2026-06-03",
+      "status": "Rejected",
+      "risk": "High",
+      "docs": 1
+    },
+    {
+      "id": "VER-105",
+      "user": "Arpit Shah",
+      "organization": "Orbit Logistics",
+      "email": "arpit@orbitfreight.com",
+      "type": "Domain & Tax ID",
+      "country": "ES",
+      "submitted": "2026-06-03",
+      "status": "Pending",
+      "risk": "Low",
+      "docs": 2
+    },
+    {
+      "id": "VER-106",
+      "user": "Jaimin Khunti",
+      "organization": "Aether AI",
+      "email": "jaimin@aether.ai",
+      "type": "SOC2 & Entity Proof",
+      "country": "AU",
+      "submitted": "2026-06-02",
+      "status": "Approved",
+      "risk": "Low",
+      "docs": 3
+    }
+  ]
+}

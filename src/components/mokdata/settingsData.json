@@ -1,0 +1,31 @@
+{
+  "platformSettings": {
+    "platformName": "Helios Workspace",
+    "supportEmail": "vrjalcreations@gmail.com"
+  },
+  "quotaConfig": {
+    "apiRateLimit": "5,000",
+    "webhookTimeoutMs": "4,500",
+    "trialDays": "14"
+  },
+  "serverInfo": [
+    {
+      "label": "Platform Release",
+      "value": "v1.0.0-LTS"
+    },
+    {
+      "label": "Runtime Engine",
+      "value": "React 19 · Vite 8"
+    },
+    {
+      "label": "Primary Cluster",
+      "value": "Connected (99.98%)",
+      "tone": "success"
+    },
+    {
+      "label": "Webhook Worker Queue",
+      "value": "12ms avg lag",
+      "tone": "primary"
+    }
+  ]
+}

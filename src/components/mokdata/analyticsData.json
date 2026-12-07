@@ -1,0 +1,159 @@
+{
+  "streams": [
+    {
+      "id": "all",
+      "label": "All Streams",
+      "description": "Combined web, API, and mobile telemetry",
+      "headline": "48,920",
+      "unit": "events/min",
+      "change": "+12.4%",
+      "peak": "64,180",
+      "latency": "28ms",
+      "errorRate": "0.04%",
+      "uniqueOrgs": "3,412",
+      "kpis": [
+        { "label": "Active sessions", "value": "14,280", "delta": "+8.6%", "up": true },
+        { "label": "Conversion rate", "value": "6.84%", "delta": "+0.9%", "up": true },
+        { "label": "Avg session time", "value": "7m 42s", "delta": "+14s", "up": true },
+        { "label": "Bounce rate", "value": "24.1%", "delta": "-1.8%", "up": true }
+      ]
+    },
+    {
+      "id": "web",
+      "label": "Web App",
+      "description": "Browser workspace & dashboard interactions",
+      "headline": "21,640",
+      "unit": "events/min",
+      "change": "+9.2%",
+      "peak": "29,400",
+      "latency": "34ms",
+      "errorRate": "0.02%",
+      "uniqueOrgs": "2,980",
+      "kpis": [
+        { "label": "Active sessions", "value": "8,910", "delta": "+7.2%", "up": true },
+        { "label": "Conversion rate", "value": "8.15%", "delta": "+1.1%", "up": true },
+        { "label": "Avg session time", "value": "9m 18s", "delta": "+22s", "up": true },
+        { "label": "Bounce rate", "value": "19.4%", "delta": "-2.1%", "up": true }
+      ]
+    },
+    {
+      "id": "api",
+      "label": "REST API",
+      "description": "Authenticated client API & webhook throughput",
+      "headline": "19,450",
+      "unit": "req/min",
+      "change": "+18.1%",
+      "peak": "27,820",
+      "latency": "19ms",
+      "errorRate": "0.06%",
+      "uniqueOrgs": "1,840",
+      "kpis": [
+        { "label": "API clients", "value": "1,840", "delta": "+11.4%", "up": true },
+        { "label": "Success rate", "value": "99.94%", "delta": "+0.03%", "up": true },
+        { "label": "P95 latency", "value": "42ms", "delta": "-6ms", "up": true },
+        { "label": "Rate-limited", "value": "0.18%", "delta": "+0.04%", "up": false }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile SDK",
+      "description": "iOS and Android executive companion telemetry",
+      "headline": "7,830",
+      "unit": "events/min",
+      "change": "+5.7%",
+      "peak": "11,240",
+      "latency": "39ms",
+      "errorRate": "0.05%",
+      "uniqueOrgs": "1,490",
+      "kpis": [
+        { "label": "Mobile sessions", "value": "5,370", "delta": "+6.1%", "up": true },
+        { "label": "Push opt-in", "value": "74.2%", "delta": "+2.3%", "up": true },
+        { "label": "Avg session time", "value": "4m 55s", "delta": "+9s", "up": true },
+        { "label": "Crash-free", "value": "99.91%", "delta": "+0.12%", "up": true }
+      ]
+    }
+  ],
+  "timeframes": ["15m", "1h", "6h", "24h", "7d"],
+  "funnelSteps": [
+    { "step": "Landing Visit", "users": 42800, "rate": "100%", "pct": 100 },
+    { "step": "Account Created", "users": 18640, "rate": "43.6%", "pct": 76 },
+    { "step": "Workspace Setup", "users": 12490, "rate": "29.2%", "pct": 58 },
+    { "step": "Team Invited", "users": 7820, "rate": "18.3%", "pct": 40 },
+    { "step": "Paid Upgrade", "users": 2928, "rate": "6.8%", "pct": 24 }
+  ],
+  "deviceBreakdown": [
+    { "name": "Desktop", "sessions": 8420 },
+    { "name": "API", "sessions": 5180 },
+    { "name": "Mobile", "sessions": 3940 },
+    { "name": "Tablet", "sessions": 1260 }
+  ],
+  "topRoutes": [
+    { "route": "/dashboard/overview", "views": "48.2K", "load": "112ms", "share": 86, "color": "primary" },
+    { "route": "/api/v2/events/ingest", "views": "36.9K", "load": "24ms", "share": 72, "color": "info" },
+    { "route": "/workspace/billing", "views": "19.4K", "load": "148ms", "share": 54, "color": "success" },
+    { "route": "/settings/team-access", "views": "11.8K", "load": "96ms", "share": 38, "color": "warning" }
+  ],
+  "cadenceOptions": ["Realtime", "Daily", "Weekly", "Monthly"],
+  "initialCohorts": [
+    {
+      "id": "COH-401",
+      "campaign": "Q2 Product-Led Launch",
+      "channel": "Organic",
+      "visitors": "18,420",
+      "activated": "1,640",
+      "rate": "8.9%",
+      "mrrImpact": "$24,600",
+      "status": "Active"
+    },
+    {
+      "id": "COH-402",
+      "campaign": "Enterprise Security Brief",
+      "channel": "Partner",
+      "visitors": "6,840",
+      "activated": "712",
+      "rate": "10.4%",
+      "mrrImpact": "$31,200",
+      "status": "Active"
+    },
+    {
+      "id": "COH-403",
+      "campaign": "Developer Docs Funnel",
+      "channel": "Referral",
+      "visitors": "11,290",
+      "activated": "940",
+      "rate": "8.3%",
+      "mrrImpact": "$14,850",
+      "status": "Active"
+    },
+    {
+      "id": "COH-404",
+      "campaign": "Spring Paid Search",
+      "channel": "Paid",
+      "visitors": "14,900",
+      "activated": "810",
+      "rate": "5.4%",
+      "mrrImpact": "$11,400",
+      "status": "Paused"
+    },
+    {
+      "id": "COH-405",
+      "campaign": "Self-Serve Team Invites",
+      "channel": "Direct",
+      "visitors": "9,510",
+      "activated": "1,120",
+      "rate": "11.8%",
+      "mrrImpact": "$19,320",
+      "status": "Active"
+    },
+    {
+      "id": "COH-406",
+      "campaign": "API Quickstart Webinar",
+      "channel": "Partner",
+      "visitors": "4,320",
+      "activated": "418",
+      "rate": "9.7%",
+      "mrrImpact": "$9,840",
+      "status": "Active"
+    }
+  ]
+}

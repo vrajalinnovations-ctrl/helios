@@ -1,0 +1,304 @@
+{
+  "timeframes": ["7D", "30D", "90D", "12M"],
+  "kpiByRange": {
+    "7D": [
+      {
+        "id": "mrr",
+        "label": "Weekly revenue",
+        "value": "$32,480",
+        "delta": "+6.4%",
+        "up": true,
+        "note": "vs prior 7 days",
+        "iconKey": "DollarSign",
+        "spark": "M0,26 L18,22 L36,24 L54,15 L72,17 L90,9 L108,11 L126,4"
+      },
+      {
+        "id": "workspaces",
+        "label": "Active workspaces",
+        "value": "3,842",
+        "delta": "+4.1%",
+        "up": true,
+        "note": "112 new signups",
+        "iconKey": "Users",
+        "spark": "M0,24 L18,23 L36,19 L54,20 L72,14 L90,12 L108,8 L126,6"
+      },
+      {
+        "id": "retention",
+        "label": "Net retention",
+        "value": "114.6%",
+        "delta": "+1.2%",
+        "up": true,
+        "note": "expansion MRR up",
+        "iconKey": "Zap",
+        "spark": "M0,22 L18,21 L36,18 L54,19 L72,15 L90,13 L108,9 L126,7"
+      },
+      {
+        "id": "sla",
+        "label": "Support SLA met",
+        "value": "98.4%",
+        "delta": "-0.3%",
+        "up": false,
+        "note": "18m avg first reply",
+        "iconKey": "ShieldCheck",
+        "spark": "M0,10 L18,12 L36,9 L54,11 L72,13 L90,10 L108,14 L126,12"
+      }
+    ],
+    "30D": [
+      {
+        "id": "mrr",
+        "label": "Monthly revenue",
+        "value": "$128,450",
+        "delta": "+14.2%",
+        "up": true,
+        "note": "vs prior 30 days",
+        "iconKey": "DollarSign",
+        "spark": "M0,26 L18,22 L36,20 L54,16 L72,14 L90,10 L108,8 L126,4"
+      },
+      {
+        "id": "workspaces",
+        "label": "Active workspaces",
+        "value": "3,842",
+        "delta": "+9.8%",
+        "up": true,
+        "note": "418 new signups",
+        "iconKey": "Users",
+        "spark": "M0,25 L18,22 L36,20 L54,17 L72,15 L90,11 L108,9 L126,5"
+      },
+      {
+        "id": "retention",
+        "label": "Net retention",
+        "value": "114.6%",
+        "delta": "+2.4%",
+        "up": true,
+        "note": "annual cohort",
+        "iconKey": "Zap",
+        "spark": "M0,22 L18,20 L36,18 L54,16 L72,15 L90,12 L108,9 L126,6"
+      },
+      {
+        "id": "sla",
+        "label": "Support SLA met",
+        "value": "98.4%",
+        "delta": "+0.8%",
+        "up": true,
+        "note": "18m avg first reply",
+        "iconKey": "ShieldCheck",
+        "spark": "M0,18 L18,15 L36,16 L54,13 L72,11 L90,10 L108,8 L126,6"
+      }
+    ],
+    "90D": [
+      {
+        "id": "mrr",
+        "label": "Quarterly revenue",
+        "value": "$371,920",
+        "delta": "+19.5%",
+        "up": true,
+        "note": "vs prior quarter",
+        "iconKey": "DollarSign",
+        "spark": "M0,27 L18,24 L36,21 L54,17 L72,15 L90,11 L108,7 L126,3"
+      },
+      {
+        "id": "workspaces",
+        "label": "Active workspaces",
+        "value": "3,842",
+        "delta": "+16.3%",
+        "up": true,
+        "note": "1,140 new signups",
+        "iconKey": "Users",
+        "spark": "M0,26 L18,23 L36,19 L54,16 L72,13 L90,10 L108,7 L126,4"
+      },
+      {
+        "id": "retention",
+        "label": "Net retention",
+        "value": "116.2%",
+        "delta": "+3.1%",
+        "up": true,
+        "note": "enterprise upgrades",
+        "iconKey": "Zap",
+        "spark": "M0,24 L18,21 L36,19 L54,15 L72,14 L90,11 L108,8 L126,5"
+      },
+      {
+        "id": "sla",
+        "label": "Support SLA met",
+        "value": "98.9%",
+        "delta": "+1.1%",
+        "up": true,
+        "note": "16m avg first reply",
+        "iconKey": "ShieldCheck",
+        "spark": "M0,19 L18,17 L36,14 L54,13 L72,10 L90,9 L108,7 L126,5"
+      }
+    ],
+    "12M": [
+      {
+        "id": "mrr",
+        "label": "Annual run rate",
+        "value": "$1.54M",
+        "delta": "+34.8%",
+        "up": true,
+        "note": "year over year",
+        "iconKey": "DollarSign",
+        "spark": "M0,28 L18,25 L36,21 L54,18 L72,13 L90,9 L108,6 L126,2"
+      },
+      {
+        "id": "workspaces",
+        "label": "Active workspaces",
+        "value": "3,842",
+        "delta": "+42.0%",
+        "up": true,
+        "note": "all active tiers",
+        "iconKey": "Users",
+        "spark": "M0,27 L18,24 L36,20 L54,16 L72,12 L90,9 L108,5 L126,3"
+      },
+      {
+        "id": "retention",
+        "label": "Net retention",
+        "value": "118.0%",
+        "delta": "+5.4%",
+        "up": true,
+        "note": "multi-year renewals",
+        "iconKey": "Zap",
+        "spark": "M0,25 L18,22 L36,18 L54,15 L72,12 L90,9 L108,6 L126,4"
+      },
+      {
+        "id": "sla",
+        "label": "Support SLA met",
+        "value": "99.1%",
+        "delta": "+1.9%",
+        "up": true,
+        "note": "15m avg first reply",
+        "iconKey": "ShieldCheck",
+        "spark": "M0,20 L18,17 L36,15 L54,12 L72,10 L90,8 L108,6 L126,4"
+      }
+    ]
+  },
+  "seriesByRange": {
+    "7D": [
+      { "label": "Mon AM", "revenue": 3920, "signups": 31, "requests": 176, "delta": "+4.2%" },
+      { "label": "Mon PM", "revenue": 4280, "signups": 36, "requests": 194, "delta": "+6.1%" },
+      { "label": "Tue AM", "revenue": 4140, "signups": 34, "requests": 188, "delta": "+5.0%" },
+      { "label": "Tue PM", "revenue": 4560, "signups": 42, "requests": 215, "delta": "+8.4%" },
+      { "label": "Wed AM", "revenue": 4210, "signups": 37, "requests": 196, "delta": "+3.9%" },
+      { "label": "Wed PM", "revenue": 4490, "signups": 40, "requests": 208, "delta": "+6.7%" },
+      { "label": "Thu AM", "revenue": 4820, "signups": 48, "requests": 232, "delta": "+9.8%" },
+      { "label": "Thu PM", "revenue": 5060, "signups": 51, "requests": 248, "delta": "+11.2%" },
+      { "label": "Fri AM", "revenue": 4910, "signups": 47, "requests": 239, "delta": "+9.4%" },
+      { "label": "Fri PM", "revenue": 5240, "signups": 55, "requests": 261, "delta": "+12.8%" },
+      { "label": "Sat AM", "revenue": 4580, "signups": 41, "requests": 204, "delta": "+7.1%" },
+      { "label": "Sat PM", "revenue": 4790, "signups": 44, "requests": 219, "delta": "+8.6%" },
+      { "label": "Sun AM", "revenue": 4650, "signups": 43, "requests": 211, "delta": "+7.8%" },
+      { "label": "Sun PM", "revenue": 4980, "signups": 49, "requests": 234, "delta": "+10.3%" }
+    ],
+    "30D": [
+      { "label": "May 02", "revenue": 22400, "signups": 72, "requests": 780, "delta": "+6.4%" },
+      { "label": "May 04", "revenue": 24100, "signups": 79, "requests": 835, "delta": "+7.8%" },
+      { "label": "May 06", "revenue": 23300, "signups": 75, "requests": 805, "delta": "+5.9%" },
+      { "label": "May 08", "revenue": 26800, "signups": 86, "requests": 890, "delta": "+9.5%" },
+      { "label": "May 10", "revenue": 28400, "signups": 92, "requests": 940, "delta": "+11.2%" },
+      { "label": "May 12", "revenue": 27100, "signups": 88, "requests": 910, "delta": "+8.7%" },
+      { "label": "May 14", "revenue": 29900, "signups": 95, "requests": 975, "delta": "+12.1%" },
+      { "label": "May 16", "revenue": 31800, "signups": 104, "requests": 1030, "delta": "+13.8%" },
+      { "label": "May 18", "revenue": 30400, "signups": 99, "requests": 995, "delta": "+11.4%" },
+      { "label": "May 20", "revenue": 33600, "signups": 110, "requests": 1085, "delta": "+14.9%" },
+      { "label": "May 22", "revenue": 34900, "signups": 115, "requests": 1130, "delta": "+15.6%" },
+      { "label": "May 24", "revenue": 33200, "signups": 108, "requests": 1070, "delta": "+13.2%" },
+      { "label": "May 26", "revenue": 36100, "signups": 118, "requests": 1165, "delta": "+16.4%" },
+      { "label": "May 28", "revenue": 35400, "signups": 114, "requests": 1145, "delta": "+15.1%" },
+      { "label": "May 30", "revenue": 37700, "signups": 122, "requests": 1210, "delta": "+18.4%" }
+    ],
+    "90D": [
+      { "label": "Mar W1", "revenue": 94200, "signups": 285, "requests": 2980, "delta": "+8.2%" },
+      { "label": "Mar W2", "revenue": 99800, "signups": 304, "requests": 3150, "delta": "+10.4%" },
+      { "label": "Mar W3", "revenue": 96400, "signups": 292, "requests": 3040, "delta": "+9.1%" },
+      { "label": "Mar W4", "revenue": 109500, "signups": 340, "requests": 3420, "delta": "+13.5%" },
+      { "label": "Apr W1", "revenue": 114200, "signups": 355, "requests": 3590, "delta": "+14.8%" },
+      { "label": "Apr W2", "revenue": 111800, "signups": 346, "requests": 3495, "delta": "+12.9%" },
+      { "label": "Apr W3", "revenue": 119600, "signups": 371, "requests": 3740, "delta": "+16.1%" },
+      { "label": "Apr W4", "revenue": 124800, "signups": 386, "requests": 3890, "delta": "+17.4%" },
+      { "label": "May W1", "revenue": 121900, "signups": 378, "requests": 3810, "delta": "+15.8%" },
+      { "label": "May W2", "revenue": 129400, "signups": 395, "requests": 4050, "delta": "+18.2%" },
+      { "label": "May W3", "revenue": 133800, "signups": 406, "requests": 4190, "delta": "+19.0%" },
+      { "label": "May W4", "revenue": 137620, "signups": 414, "requests": 4310, "delta": "+19.5%" }
+    ],
+    "12M": [
+      { "label": "Jan", "revenue": 82400, "signups": 195, "requests": 2620, "delta": "+11.2%" },
+      { "label": "Feb", "revenue": 88000, "signups": 210, "requests": 2800, "delta": "+13.6%" },
+      { "label": "Mar", "revenue": 85900, "signups": 204, "requests": 2740, "delta": "+12.1%" },
+      { "label": "Apr", "revenue": 93400, "signups": 232, "requests": 2980, "delta": "+16.4%" },
+      { "label": "May", "revenue": 96500, "signups": 245, "requests": 3120, "delta": "+18.0%" },
+      { "label": "Jun", "revenue": 104200, "signups": 278, "requests": 3480, "delta": "+21.5%" },
+      { "label": "Jul", "revenue": 101800, "signups": 268, "requests": 3390, "delta": "+19.8%" },
+      { "label": "Aug", "revenue": 112800, "signups": 305, "requests": 3790, "delta": "+24.2%" },
+      { "label": "Sep", "revenue": 116900, "signups": 329, "requests": 3940, "delta": "+26.9%" },
+      { "label": "Oct", "revenue": 121400, "signups": 356, "requests": 4120, "delta": "+29.1%" },
+      { "label": "Nov", "revenue": 124900, "signups": 388, "requests": 4320, "delta": "+31.8%" },
+      { "label": "Dec", "revenue": 128450, "signups": 418, "requests": 4540, "delta": "+34.8%" }
+    ]
+  },
+  "planBreakdown": [
+    { "name": "Enterprise", "share": 48, "amount": "$61,656", "seats": "1,420 seats", "color": "var(--primary-color)" },
+    { "name": "Growth", "share": 31, "amount": "$39,820", "seats": "1,680 seats", "color": "#3b82f6" },
+    { "name": "Starter", "share": 15, "amount": "$19,268", "seats": "590 seats", "color": "#f59e0b" },
+    { "name": "Add-ons", "share": 6, "amount": "$7,706", "seats": "152 orgs", "color": "#8b5cf6" }
+  ],
+  "recentInvoices": [
+    { "id": "INV-4821", "customer": "Northstar Labs", "plan": "Enterprise Annual", "date": "Today, 10:24 AM", "amount": "$4,800.00", "status": "Paid" },
+    { "id": "INV-4820", "customer": "Kinetix Cloud", "plan": "Growth Monthly", "date": "Today, 08:40 AM", "amount": "$1,290.00", "status": "Paid" },
+    { "id": "INV-4819", "customer": "Verve Commerce", "plan": "Enterprise Monthly", "date": "Yesterday, 05:12 PM", "amount": "$2,450.00", "status": "Pending" },
+    { "id": "INV-4818", "customer": "Orbit Logistics", "plan": "Growth Monthly", "date": "Yesterday, 01:05 PM", "amount": "$890.00", "status": "Paid" },
+    { "id": "INV-4817", "customer": "Lumen Studio", "plan": "Starter Annual", "date": "Jun 02, 09:45 AM", "amount": "$540.00", "status": "Pending" }
+  ],
+  "systemMetrics": [
+    { "label": "API Gateway Uptime", "value": 99, "display": "99.98%", "color": "primary" },
+    { "label": "Workspace Storage", "value": 68, "display": "68%", "color": "info" },
+    { "label": "Seat Utilization", "value": 84, "display": "84%", "color": "success" }
+  ],
+  "activityFeed": [
+    { "id": 1, "title": "Northstar Labs upgraded to Enterprise", "meta": "Billing • 12m ago", "iconKey": "CreditCard", "tone": "bg-primary/15 text-primary" },
+    { "id": 2, "title": "2 workspace verifications approved", "meta": "Compliance • 45m ago", "iconKey": "CheckCircle2", "tone": "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400" },
+    { "id": 3, "title": "Webhook latency alert resolved in EU-West", "meta": "Operations • 2h ago", "iconKey": "Activity", "tone": "bg-blue-500/15 text-blue-600 dark:text-blue-400" },
+    { "id": 4, "title": "3 new enterprise support tickets triaged", "meta": "Help Desk • 4h ago", "iconKey": "LifeBuoy", "tone": "bg-amber-500/15 text-amber-600 dark:text-amber-400" }
+  ],
+  "acquisitionData": [
+    { "channel": "Organic", "visits": 18400, "conversions": 1420 },
+    { "channel": "Direct", "visits": 14200, "conversions": 1180 },
+    { "channel": "Referral", "visits": 9800, "conversions": 960 },
+    { "channel": "Paid", "visits": 11500, "conversions": 740 },
+    { "channel": "Partner", "visits": 6400, "conversions": 610 }
+  ],
+  "trafficSources": [
+    { "name": "Organic Search", "visitors": "18.4K", "share": 41, "rate": "7.7% conv.", "color": "primary" },
+    { "name": "Direct & Brand", "visitors": "14.2K", "share": 32, "rate": "8.3% conv.", "color": "info" },
+    { "name": "Product-Led Invites", "visitors": "9.8K", "share": 22, "rate": "9.8% conv.", "color": "success" },
+    { "name": "Paid Acquisition", "visitors": "6.4K", "share": 15, "rate": "6.4% conv.", "color": "warning" }
+  ],
+  "regionalMetrics": [
+    { "region": "North America", "orgs": "1,620 workspaces", "revenue": "$64,225", "delta": "+16.4%", "share": 50, "color": "primary" },
+    { "region": "Europe (EMEA)", "orgs": "1,180 workspaces", "revenue": "$38,535", "delta": "+12.8%", "share": 30, "color": "info" },
+    { "region": "Asia-Pacific", "orgs": "742 workspaces", "revenue": "$17,983", "delta": "+21.2%", "share": 14, "color": "success" },
+    { "region": "Latin America", "orgs": "300 workspaces", "revenue": "$7,707", "delta": "+9.4%", "share": 6, "color": "purple" }
+  ],
+  "initialMilestones": [
+    { "id": 1, "title": "Enterprise SSO & SCIM v2 rollout", "owner": "Platform Team", "due": "Jun 18", "progress": 85, "done": false },
+    { "id": 2, "title": "SOC2 Type II annual compliance audit", "owner": "Security Ops", "due": "Completed", "progress": 100, "done": true },
+    { "id": 3, "title": "EU-Central data residency cluster", "owner": "Infrastructure", "due": "Jun 24", "progress": 62, "done": false },
+    { "id": 4, "title": "Self-serve seat proration billing v3", "owner": "Revenue Eng", "due": "Completed", "progress": 100, "done": true }
+  ],
+  "topWorkspaces": [
+    { "id": "WS-101", "name": "Northstar Labs", "tier": "Enterprise", "seats": 148, "spend": "$4,800", "usage": "92%", "status": "Healthy" },
+    { "id": "WS-102", "name": "Verve Commerce", "tier": "Enterprise", "seats": 112, "spend": "$3,640", "usage": "88%", "status": "Healthy" },
+    { "id": "WS-103", "name": "Kinetix Cloud", "tier": "Growth", "seats": 64, "spend": "$1,890", "usage": "76%", "status": "Healthy" },
+    { "id": "WS-104", "name": "Aether AI", "tier": "Enterprise", "seats": 96, "spend": "$3,120", "usage": "95%", "status": "Review" },
+    { "id": "WS-105", "name": "Orbit Logistics", "tier": "Growth", "seats": 52, "spend": "$1,290", "usage": "69%", "status": "Healthy" }
+  ],
+  "teamRoster": [
+    { "name": "Aarav Patel", "role": "Platform Lead", "status": "Online", "avatarKey": "img1" },
+    { "name": "Maya Lin", "role": "Billing Ops", "status": "Online", "avatarKey": "img2" },
+    { "name": "Liam Brooks", "role": "Site Reliability", "status": "On Call", "avatarKey": "img4" },
+    { "name": "Sofia Gomez", "role": "Customer Success", "status": "Busy", "avatarKey": "img5" }
+  ],
+  "serviceEndpoints": [
+    { "name": "Auth & SSO Gateway", "region": "us-east-1", "latency": "24ms", "uptime": "99.99%" },
+    { "name": "Billing & Webhooks", "region": "eu-west-1", "latency": "41ms", "uptime": "99.96%" },
+    { "name": "Analytics Edge API", "region": "global-edge", "latency": "18ms", "uptime": "99.99%" },
+    { "name": "Asset Storage CDN", "region": "ap-south-1", "latency": "32ms", "uptime": "99.98%" }
+  ]
+}

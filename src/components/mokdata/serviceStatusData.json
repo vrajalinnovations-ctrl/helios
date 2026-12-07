@@ -1,0 +1,133 @@
+{
+  "statusFilters": [
+    "all",
+    "active",
+    "paused",
+    "halted"
+  ],
+  "summaryCards": [
+    {
+      "id": "services",
+      "title": "Monitored Services",
+      "value": "18",
+      "iconName": "Server",
+      "tone": "primary",
+      "change": "+2",
+      "up": true,
+      "badge": "Global",
+      "context": "Core API • Auth • Edge • Billing"
+    },
+    {
+      "id": "healthy",
+      "title": "Healthy Endpoints",
+      "value": "16",
+      "iconName": "Activity",
+      "tone": "success",
+      "change": "99.97%",
+      "up": true,
+      "badge": "Live SLA",
+      "context": "2 services in maintenance"
+    },
+    {
+      "id": "throughput",
+      "title": "24h Request Volume",
+      "value": "14.8M",
+      "iconName": "Globe",
+      "tone": "info",
+      "change": "+12.8%",
+      "up": true,
+      "badge": "Traffic",
+      "context": "Ingestion Edge leads at 5.2M"
+    },
+    {
+      "id": "latency",
+      "title": "Avg. P95 Latency",
+      "value": "34ms",
+      "iconName": "Gauge",
+      "tone": "warning",
+      "change": "-4ms",
+      "up": true,
+      "badge": "Fast",
+      "context": "Across 6 edge regions"
+    }
+  ],
+  "services": [
+    {
+      "id": "SRV-01",
+      "service": "Auth & SAML SSO",
+      "region": "us-east-1",
+      "tier": "Core",
+      "latency": "24ms",
+      "delta": "-3.2%",
+      "uptime": "99.99%",
+      "requests24h": "3.42M",
+      "status": "Active"
+    },
+    {
+      "id": "SRV-02",
+      "service": "Analytics Ingestion API",
+      "region": "global-edge",
+      "tier": "Telemetry",
+      "latency": "18ms",
+      "delta": "-5.1%",
+      "uptime": "99.99%",
+      "requests24h": "5.21M",
+      "status": "Active"
+    },
+    {
+      "id": "SRV-03",
+      "service": "Billing & Invoice Engine",
+      "region": "eu-west-1",
+      "tier": "Finance",
+      "latency": "41ms",
+      "delta": "+1.4%",
+      "uptime": "99.96%",
+      "requests24h": "1.18M",
+      "status": "Active"
+    },
+    {
+      "id": "SRV-04",
+      "service": "Webhook Dispatcher",
+      "region": "eu-central-1",
+      "tier": "Events",
+      "latency": "64ms",
+      "delta": "+8.5%",
+      "uptime": "99.82%",
+      "requests24h": "2.05M",
+      "status": "Paused"
+    },
+    {
+      "id": "SRV-05",
+      "service": "Export & PDF Worker",
+      "region": "us-west-2",
+      "tier": "Batch",
+      "latency": "112ms",
+      "delta": "-2.0%",
+      "uptime": "99.91%",
+      "requests24h": "480K",
+      "status": "Active"
+    },
+    {
+      "id": "SRV-06",
+      "service": "Legacy Search Index",
+      "region": "ap-south-1",
+      "tier": "Search",
+      "latency": "185ms",
+      "delta": "+14.0%",
+      "uptime": "98.40%",
+      "requests24h": "310K",
+      "status": "Halted"
+    },
+    {
+      "id": "SRV-07",
+      "service": "Asset Storage CDN",
+      "region": "global-edge",
+      "tier": "Media",
+      "latency": "22ms",
+      "delta": "-4.6%",
+      "uptime": "99.98%",
+      "requests24h": "2.15M",
+      "status": "Active"
+    }
+  ]
+}
