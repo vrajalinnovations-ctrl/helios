@@ -5,14 +5,7 @@ import { ChevronDown, Settings } from 'lucide-react';
 import { useTheme } from '../context/themecontext';
 import { menuItems } from './menudata';
 import BrandLogo from '../ui/brandlogo';
-import {
-    cx,
-    sectionHeaderClass,
-    navItemClass,
-    dropdownBtnClass,
-    subItemClass,
-    labelFade,
-} from './stylehelpers';
+import { cx, sectionHeaderClass, navItemClass, dropdownBtnClass, subItemClass, labelFade, } from './stylehelpers';
 
 const SIDEBAR_TRANSITION = { duration: 0.35, ease: [0.22, 1, 0.36, 1] };
 
@@ -65,7 +58,7 @@ const Sidebar = ({ isSidebarExpanded, mobileSidebar, setMobileSidebar, isHovered
                         : 'bg-white/75 bg-linear-to-b from-primary-50/75 via-white/85 to-primary-100/45 border-primary-200/80'
                 )}
             >
-                {/* LOGO */}
+               
                 <div
                     className={cx(
                         'sticky top-0 z-10 h-20 shrink-0 flex items-center border-b px-4 backdrop-blur-md',
@@ -97,7 +90,7 @@ const Sidebar = ({ isSidebarExpanded, mobileSidebar, setMobileSidebar, isHovered
                     )}
                 </div>
 
-                {/* MENU */}
+              
                 <nav aria-label="Sidebar navigation" className="flex-1 p-3 flex flex-col gap-1">
                     {menuItems.map((item, index) => {
                         if (item.section) {

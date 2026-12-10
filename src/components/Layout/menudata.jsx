@@ -1,26 +1,5 @@
-import React from 'react';
-import {
-    LayoutDashboard,
-    LineChart,
-    Shield,
-    Receipt,
-    CreditCard,
-    UserCheck,
-    Server,
-    LifeBuoy,
-    ClipboardCheck,
-    Settings,
-    KeyRound,
-    AlertCircle,
-    Layers,
-    BarChart3,
-    Table,
-} from 'lucide-react';
+import { LayoutDashboard, LineChart, Shield, Receipt, CreditCard, UserCheck, Server, LifeBuoy, ClipboardCheck, Settings, KeyRound, AlertCircle, Layers, BarChart3, Table, } from 'lucide-react';
 
-// ---- menu config: add a new item anywhere in this array to extend the sidebar ----
-// Plain item:   { title, icon, path }
-// Dropdown:     { title, icon, submenu: [{ title, path }, ...] }
-// New group:    { section: 'Label' }
 export const menuItems = [
     { section: 'Dashboards' },
     { title: 'Overview', icon: <LayoutDashboard size={16} strokeWidth={1.5} />, path: '/' },

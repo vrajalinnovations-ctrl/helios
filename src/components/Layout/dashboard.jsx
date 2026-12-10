@@ -43,7 +43,6 @@ const DashboardLayout = () => {
                     : 'bg-slate-50 bg-linear-to-br from-primary-50/50 via-slate-50 to-primary-100/35 text-zinc-900'
             }`}
         >
-            {/* Subtle primary ambient backdrop behind glass surfaces */}
             <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
                 <div className="absolute -top-32 start-1/3 h-96 w-96 rounded-full bg-radial from-primary-500/20 via-primary-400/10 to-transparent blur-3xl opacity-70 dark:opacity-60" />
                 <div className="absolute top-1/4 -end-20 h-96 w-96 rounded-full bg-radial from-primary-400/15 via-primary-500/10 to-transparent blur-3xl opacity-60 dark:opacity-50" />
@@ -58,7 +57,7 @@ const DashboardLayout = () => {
                 isLgUp={isLgUp}
             />
 
-            {/* MAIN */}
+          
             <motion.div
                 animate={contentMargin}
                 transition={SIDEBAR_TRANSITION}
@@ -74,7 +73,6 @@ const DashboardLayout = () => {
                     sticky={navbarSticky}
                 />
 
-                {/* PAGE CONTENT */}
                 <div className="flex-1 min-w-0 flex flex-col justify-between relative">
                     <div className="flex-1 min-w-0 relative z-10 overflow-x-clip">
                         <Suspense fallback={<RouteSpinner />}>

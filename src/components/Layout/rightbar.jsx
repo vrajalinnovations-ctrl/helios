@@ -1,17 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import {
-  X,
-  Sun,
-  Moon,
-  PanelLeft,
-  Pin,
-  ArrowDownWideNarrow,
-  Palette,
-  Check,
-  RotateCcw,
-  Sparkles,
-} from 'lucide-react';
+import {  X,  Sun,  Moon,  PanelLeft,  Pin,  ArrowDownWideNarrow,  Palette,  Check,  RotateCcw,  Sparkles,} from 'lucide-react';
 import { useTheme } from '../context/themecontext';
 import { cx } from './stylehelpers';
 
@@ -100,7 +89,6 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             : 'bg-white/85 bg-linear-to-b from-primary-50/80 via-white/90 to-primary-100/50 text-zinc-900 border-primary-200/80 ring-1 ring-inset ring-white shadow-2xl shadow-primary-950/15'
         )}
       >
-        {/* Subtle ambient radial light inside drawer */}
         <div
           aria-hidden="true"
           className={cx(
@@ -111,7 +99,7 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
           )}
         />
 
-        {/* Pinned Header */}
+     
         <div
           className={cx(
             'relative z-10 shrink-0 px-5 py-4 border-b flex items-center justify-between gap-3',
@@ -144,12 +132,12 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
           </button>
         </div>
 
-        {/* Scrollable Body (isolated from Lenis smooth wheel capture) */}
+    
         <div
           data-lenis-prevent
           className="relative z-10 flex-1 min-h-0 overflow-y-auto overscroll-contain p-5 space-y-4"
         >
-          {/* Live Accent Summary Pill */}
+  
           <div
             className={cx(
               'rounded-2xl border p-3.5 flex items-center justify-between gap-3',
@@ -174,7 +162,7 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             </span>
           </div>
 
-          {/* Theme Mode */}
+          
           <div className={sectionCardCls}>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-medium text-zinc-600 dark:text-zinc-300">
@@ -195,7 +183,6 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             </div>
           </div>
 
-          {/* Layout Direction & Navbar */}
           <div className={sectionCardCls}>
             <div className="space-y-3">
               <div>
@@ -238,7 +225,7 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
             </div>
           </div>
 
-          {/* Primary Color Palette */}
+          
           <div className={sectionCardCls}>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-xs font-medium text-zinc-600 dark:text-zinc-300">
@@ -308,7 +295,7 @@ const RightBar = ({ settingsOpen, setSettingsOpen, navbarSticky, setNavbarSticky
           </div>
         </div>
 
-        {/* Pinned Footer */}
+
         <div
           className={cx(
             'relative z-10 shrink-0 px-5 py-3.5 border-t flex items-center justify-between gap-2.5',

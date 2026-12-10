@@ -1,30 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import {
-    Search,
-    Menu,
-    Bell,
-    Mail,
-    Sun,
-    Moon,
-    Settings,
-    ChevronLeft,
-    ChevronRight,
-    ChevronDown,
-    CreditCard,
-    LayoutDashboard,
-    LogOut,
-    UserRound,
-    ShieldAlert,
-    Activity,
-    UserPlus,
-    ArrowUpRight,
-    CheckCheck,
-    ArrowRight,
-    Maximize,
-    Minimize,
-} from 'lucide-react';
+import {   Search,   Menu,   Bell,   Mail,   Sun,   Moon,   Settings,   ChevronLeft,   ChevronRight,   ChevronDown,   CreditCard,  LayoutDashboard, LogOut, UserRound, ShieldAlert, Activity, UserPlus, ArrowUpRight, CheckCheck, ArrowRight, Maximize, Minimize,} from 'lucide-react';
 import { useTheme } from '../context/themecontext';
 import { cx, btnNeutral, btnPrimary } from './stylehelpers';
 import avatarImg from '../../assets/user/avatar-1.jpg';
@@ -128,7 +105,7 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                     : 'bg-white/75 bg-linear-to-r from-primary-50/75 via-white/85 to-primary-100/45 border-primary-200/75'
             )}
         >
-            {/* Left: Sidebar Toggle + Welcome Block */}
+            
             <div className="flex items-center gap-3 min-w-0">
                 <button
                     type="button"
@@ -161,7 +138,6 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                 </div>
             </div>
 
-            {/* Right: Search/Ask Pill + Toolbar Circles + Profile */}
             <div ref={menuRef} className="flex items-center gap-2 min-w-0">
                 <div
                     className={cx(
@@ -210,7 +186,7 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                     )}
                 </button>
 
-                {/* Notifications */}
+       
                 <div className="relative hidden sm:block">
                     <button
                         type="button"
@@ -289,7 +265,7 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                     </AnimatePresence>
                 </div>
 
-                {/* Messages */}
+         
                 <div className="relative hidden md:block">
                     <button
                         type="button"
@@ -373,7 +349,6 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
                     </AnimatePresence>
                 </div>
 
-                {/* Theme / RightBar Settings */}
                 <button
                     type="button"
                     onClick={() => setSettingsOpen(!settingsOpen)}
@@ -385,7 +360,7 @@ const Navbar = ({ sidebarOpen, setSidebarOpen, isSidebarExpanded, setMobileSideb
 
                 <div className={cx('w-px h-5 mx-0.5 hidden sm:block', isDark ? 'bg-white/10' : 'bg-zinc-200')} />
 
-                {/* Profile Trigger (Avatar + Name + Email) */}
+        
                 <div className="relative">
                     <button
                         type="button"
